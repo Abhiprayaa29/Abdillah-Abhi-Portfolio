@@ -540,6 +540,47 @@ function initWorkSection() {
   const dialogClose = document.getElementById('projectDialogClose');
   const dialogBody = document.getElementById('projectDialogBody');
 
+  const toggleMoreWorkBtn = document.getElementById('toggleMoreWork');
+  const toggleMoreWorkRow = toggleMoreWorkBtn ? toggleMoreWorkBtn.closest('.section-expand-row') : null;
+  const INITIAL_WORK_VISIBLE = 6;
+  let activeWorkFilter = 'all';
+  let workExpanded = false;
+
+  function applyWorkVisibility() {
+    let shown = 0;
+    let totalMatching = 0;
+    projectEntries.forEach(entry => {
+      const disc = entry.dataset.discipline;
+      const matches =
+        activeWorkFilter === 'all' ||
+        disc === activeWorkFilter ||
+        (activeWorkFilter === 'hybrid' && disc === 'combined');
+
+      if (!matches) {
+        entry.style.display = 'none';
+        return;
+      }
+
+      totalMatching += 1;
+      const shouldShow = activeWorkFilter !== 'all' || workExpanded || shown < INITIAL_WORK_VISIBLE;
+      if (shouldShow) {
+        entry.style.display = 'grid';
+        shown += 1;
+      } else {
+        entry.style.display = 'none';
+      }
+    });
+
+    if (toggleMoreWorkBtn && toggleMoreWorkRow) {
+      const needsToggle = activeWorkFilter === 'all' && totalMatching > INITIAL_WORK_VISIBLE;
+      toggleMoreWorkRow.hidden = !needsToggle;
+      toggleMoreWorkBtn.setAttribute('aria-expanded', String(workExpanded));
+      toggleMoreWorkBtn.textContent = workExpanded
+        ? 'Show fewer projects'
+        : `Show all ${totalMatching} projects`;
+    }
+  }
+
   // Filter Projects by Discipline
   filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
@@ -549,18 +590,19 @@ function initWorkSection() {
       });
       btn.classList.add('active');
       btn.setAttribute('aria-pressed', 'true');
-      const filter = btn.dataset.filter;
-
-      projectEntries.forEach(entry => {
-        const disc = entry.dataset.discipline;
-        if (filter === 'all' || disc === filter || (filter === 'hybrid' && disc === 'combined')) {
-          entry.style.display = 'grid';
-        } else {
-          entry.style.display = 'none';
-        }
-      });
+      activeWorkFilter = btn.dataset.filter;
+      applyWorkVisibility();
     });
   });
+
+  if (toggleMoreWorkBtn) {
+    toggleMoreWorkBtn.addEventListener('click', () => {
+      workExpanded = !workExpanded;
+      applyWorkVisibility();
+    });
+  }
+
+  applyWorkVisibility();
 
   let activeProjectId = null;
 
@@ -1138,20 +1180,150 @@ function initScrollSpyAndBackToTop() {
   }
 
   const backToTopBtn = document.getElementById('backToTopBtn');
-  if (backToTopBtn) {
-    const toggleVisibility = () => {
+  const progressBar = document.getElementById('readingProgress');
+
+  const onScrollUpdate = () => {
+    if (backToTopBtn) {
       const visible = window.scrollY > 520;
       backToTopBtn.hidden = !visible;
       backToTopBtn.classList.toggle('is-visible', visible);
-    };
-    window.addEventListener('scroll', toggleVisibility, { passive: true });
-    toggleVisibility();
+    }
+    if (progressBar) {
+      const scrollMax = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = scrollMax > 0 ? Math.min(100, Math.max(0, (window.scrollY / scrollMax) * 100)) : 0;
+      progressBar.style.width = `${pct.toFixed(2)}%`;
+    }
+  };
 
+  window.addEventListener('scroll', onScrollUpdate, { passive: true });
+  window.addEventListener('resize', onScrollUpdate, { passive: true });
+  onScrollUpdate();
+
+  if (backToTopBtn) {
     backToTopBtn.addEventListener('click', () => {
       const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
     });
   }
+}
+
+function initCertificatesSection() {
+  const filterBtns = document.querySelectorAll('.cert-filter-bar .filter-btn');
+  const cards = document.querySelectorAll('#certificateGrid .certificate-card');
+  const toggleBtn = document.getElementById('toggleMoreCerts');
+  const toggleRow = toggleBtn ? toggleBtn.closest('.section-expand-row') : null;
+  if (!cards.length) return;
+
+  const INITIAL_CERTS_VISIBLE = 6;
+  let activeCat = 'all';
+  let expanded = false;
+
+  function applyCertVisibility() {
+    let shown = 0;
+    let totalMatching = 0;
+    cards.forEach((card) => {
+      const matches = activeCat === 'all' || card.dataset.certCat === activeCat;
+      if (!matches) {
+        card.style.display = 'none';
+        return;
+      }
+      totalMatching += 1;
+      const shouldShow = activeCat !== 'all' || expanded || shown < INITIAL_CERTS_VISIBLE;
+      if (shouldShow) {
+        card.style.display = '';
+        shown += 1;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+
+    if (toggleBtn && toggleRow) {
+      const needsToggle = activeCat === 'all' && totalMatching > INITIAL_CERTS_VISIBLE;
+      toggleRow.hidden = !needsToggle;
+      toggleBtn.setAttribute('aria-expanded', String(expanded));
+      toggleBtn.textContent = expanded
+        ? 'Show fewer certificates'
+        : `Show all ${totalMatching} certificates`;
+    }
+  }
+
+  filterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach((b) => {
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
+      activeCat = btn.dataset.certFilter || 'all';
+      applyCertVisibility();
+    });
+  });
+
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', () => {
+      expanded = !expanded;
+      applyCertVisibility();
+    });
+  }
+
+  applyCertVisibility();
+}
+
+function initImageLightbox() {
+  const lightbox = document.getElementById('imageLightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxCaption = document.getElementById('lightboxCaption');
+  const lightboxClose = document.getElementById('lightboxClose');
+  if (!lightbox || !lightboxImg) return;
+
+  const openLightbox = (img) => {
+    const src = img.currentSrc || img.src;
+    if (!src) return;
+    lightboxImg.src = src;
+    lightboxImg.alt = img.alt || '';
+    if (lightboxCaption) lightboxCaption.textContent = img.alt || '';
+    if (!lightbox.open) lightbox.showModal();
+  };
+
+  document.addEventListener('click', (e) => {
+    const img = e.target.closest('.project-img, #projectDialogBody figure img');
+    if (img) openLightbox(img);
+  });
+
+  if (lightboxClose) {
+    lightboxClose.addEventListener('click', () => lightbox.close());
+  }
+
+  lightbox.addEventListener('click', (e) => {
+    const rect = lightbox.getBoundingClientRect();
+    if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) {
+      lightbox.close();
+    }
+  });
+}
+
+function initScrollReveal() {
+  const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduced || !('IntersectionObserver' in window)) return;
+
+  const sections = document.querySelectorAll('main > section:not(#top)');
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.04, rootMargin: '0px 0px -32px 0px' }
+  );
+
+  sections.forEach((section) => {
+    section.classList.add('reveal-ready');
+    observer.observe(section);
+  });
 }
 
 function initDeepLinks() {
@@ -1182,9 +1354,12 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileNavigation();
   initInteractiveSplitHero();
   initWorkSection();
+  initCertificatesSection();
   initShelves();
   initVideoGallery();
+  initImageLightbox();
   initScrollSpyAndBackToTop();
+  initScrollReveal();
   initContactAndAnalytics();
   initDeepLinks();
 });

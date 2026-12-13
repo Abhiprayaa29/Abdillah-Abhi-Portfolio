@@ -29,7 +29,7 @@
 
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#F7F8FB" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#111722" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="manifest" href="./manifest.webmanifest" />
 
@@ -42,7 +42,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 
     <!-- Core Stylesheet with Version Cache-Buster -->
-    <link rel="stylesheet" href="./styles.css?v=20261214-v16" />
+    <link rel="stylesheet" href="./styles.css?v=20261214-v17" />
 
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
@@ -68,6 +68,7 @@
   <body>
     <!-- Accessibility Skip Link -->
     <a href="#main" class="skip-link">Skip to main content</a>
+    <div id="readingProgress" class="reading-progress" aria-hidden="true"></div>
 
     <!-- =====================================================================
          MINIMALIST EDITORIAL HEADER (Tania Rascia / Adham Dannaway Inspired)
@@ -85,11 +86,9 @@
         <nav class="primary-nav" id="primaryNav" aria-label="Main Navigation">
           <a href="#work" class="nav-link">Work</a>
           <a href="#videos" class="nav-link">Videos</a>
-          <a href="#certificates" class="nav-link">Certificates</a>
-          <a href="#shelves" class="nav-link">Shelves</a>
-          <a href="#notes" class="nav-link">Notes</a>
           <a href="#about" class="nav-link">About</a>
           <a href="#experience" class="nav-link">Experience</a>
+          <a href="#shelves" class="nav-link">Shelves</a>
           <a href="#contact" class="nav-link">Contact</a>
         </nav>
 
@@ -211,9 +210,18 @@
               <a href="#shelves" class="btn-editorial-secondary">Explore My Shelves &rarr;</a>
               <a href="cv/Abhi_CV_Tech.pdf" target="_blank" rel="noopener noreferrer" class="btn-editorial-secondary">Download CV (PDF) &darr;</a>
             </div>
+
+            <div class="hero-proof-strip" aria-label="Portfolio highlights">
+              <span class="hero-proof-item"><strong>9</strong> Projects</span>
+              <span class="hero-proof-sep" aria-hidden="true">&middot;</span>
+              <span class="hero-proof-item"><strong>Best Video Winner</strong> Find IT! UGM</span>
+              <span class="hero-proof-sep" aria-hidden="true">&middot;</span>
+              <span class="hero-proof-item"><strong>12</strong> Verified Credentials</span>
+            </div>
           </div>
         </div>
       </section>
+
 
 
 
@@ -248,6 +256,7 @@
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
+                  <span class="featured-pill">Featured</span>
                   <span class="discipline-tag">Hybrid / Security × UX</span>
                   <span>·</span>
                   <span>Lead Architect</span>
@@ -287,6 +296,7 @@
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
+                  <span class="featured-pill">Featured</span>
                   <span class="discipline-tag">Hybrid / Broadcast &amp; Web</span>
                   <span>·</span>
                   <span>Developer &amp; UI Designer</span>
@@ -494,6 +504,7 @@
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
+                  <span class="featured-pill">Featured</span>
                   <span class="discipline-tag">Development / AI &amp; Security</span>
                   <span>·</span>
                   <span>Agent Architect</span>
@@ -546,14 +557,19 @@
             </article>
 
           </div>
+
+          <div class="section-expand-row">
+            <button id="toggleMoreWork" class="btn-editorial-secondary" type="button" aria-expanded="false">Show all 9 projects</button>
+          </div>
         </div>
       </section>
+
 
       <!-- Video portfolio, separate from software projects -->
       <section class="section-video-portfolio" id="videos">
         <div class="container">
           <div class="section-editorial-header">
-            <span class="section-label">Video Portfolio</span>
+            <span class="section-label">02 / Video Portfolio</span>
             <h2 class="section-title">Selected Videos</h2>
             <p class="section-desc">
               Project demonstrations and event films, collected separately from the software project case studies.
@@ -632,178 +648,6 @@
         </div>
       </section>
 
-      <section class="section-certificates" id="certificates">
-        <div class="container">
-          <div class="section-editorial-header">
-            <span class="section-label">Credentials &amp; Awards</span>
-            <h2 class="section-title">Certificates</h2>
-            <p class="section-desc">
-              A collection of course certificates and competition awards. Open any card to view its source document.
-            </p>
-          </div>
-
-          <div class="certificate-grid">
-            <article class="certificate-card">
-              <a class="certificate-preview" href="assets/sertifikat/ibm-getting-started-data.pdf" target="_blank" rel="noopener noreferrer" aria-label="View IBM SkillsBuild Getting Started with Data certificate">
-                <img src="assets/sertifikat/preview/ibm-getting-started-data-thumb.webp" alt="IBM SkillsBuild Getting Started with Data certificate preview" loading="lazy" />
-              </a>
-              <div class="certificate-card-body"><span class="certificate-issuer">IBM SkillsBuild · Oct 2026</span><h3>Getting Started with Data</h3><a href="assets/sertifikat/ibm-getting-started-data.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
-            </article>
-
-            <article class="certificate-card">
-              <a class="certificate-preview" href="assets/sertifikat/ibm-introduction-to-llm.pdf" target="_blank" rel="noopener noreferrer" aria-label="View IBM SkillsBuild Introduction to Large Language Models certificate">
-                <img src="assets/sertifikat/preview/ibm-introduction-to-llm-thumb.webp" alt="IBM SkillsBuild Introduction to Large Language Models certificate preview" loading="lazy" />
-              </a>
-              <div class="certificate-card-body"><span class="certificate-issuer">IBM SkillsBuild · Oct 2026</span><h3>Introduction to Large Language Models</h3><a href="assets/sertifikat/ibm-introduction-to-llm.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
-            </article>
-
-            <article class="certificate-card">
-              <a class="certificate-preview" href="assets/sertifikat/ibm-build-an-ai-agent.pdf" target="_blank" rel="noopener noreferrer" aria-label="View IBM SkillsBuild Build an AI Agent certificate">
-                <img src="assets/sertifikat/preview/ibm-build-an-ai-agent-thumb.webp" alt="IBM SkillsBuild Build an AI Agent certificate preview" loading="lazy" />
-              </a>
-              <div class="certificate-card-body"><span class="certificate-issuer">IBM SkillsBuild · Oct 2026</span><h3>Intelligent by Design: Build an AI Agent</h3><a href="assets/sertifikat/ibm-build-an-ai-agent.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
-            </article>
-
-            <article class="certificate-card">
-              <a class="certificate-preview" href="assets/sertifikat/ibm-lab-troubleshoot-code.pdf" target="_blank" rel="noopener noreferrer" aria-label="View IBM SkillsBuild Troubleshoot Your Code certificate">
-                <img src="assets/sertifikat/preview/ibm-lab-troubleshoot-code-thumb.webp" alt="IBM SkillsBuild Troubleshoot Your Code Using IBM Bob certificate preview" loading="lazy" />
-              </a>
-              <div class="certificate-card-body"><span class="certificate-issuer">IBM SkillsBuild · Oct 2026</span><h3>Lab: Troubleshoot Your Code Using IBM Bob</h3><a href="assets/sertifikat/ibm-lab-troubleshoot-code.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
-            </article>
-
-            <article class="certificate-card">
-              <a class="certificate-preview" href="assets/sertifikat/dicoding-fundamental-analisis-data.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Dicoding Belajar Fundamental Analisis Data certificate">
-                <img src="assets/sertifikat/preview/dicoding-fundamental-analisis-data-thumb.webp" alt="Dicoding Belajar Fundamental Analisis Data certificate preview" loading="lazy" />
-              </a>
-              <div class="certificate-card-body"><span class="certificate-issuer">Dicoding · Oct 2026</span><h3>Belajar Fundamental Analisis Data</h3><a href="assets/sertifikat/dicoding-fundamental-analisis-data.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
-            </article>
-
-            <article class="certificate-card">
-              <a class="certificate-preview" href="assets/sertifikat/komdigi-2026-nocode-studio.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Komdigi Kecerdasan Artifisial No-Code Studio certificate">
-                <img src="assets/sertifikat/preview/komdigi-2026-nocode-studio-thumb.webp" alt="Komdigi Kecerdasan Artifisial No-Code Studio certificate preview" loading="lazy" />
-              </a>
-              <div class="certificate-card-body"><span class="certificate-issuer">BBLSDM Komdigi · Oct 2026</span><h3>Kecerdasan Artifisial No-Code Studio</h3><a href="assets/sertifikat/komdigi-2026-nocode-studio.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
-            </article>
-
-            <article class="certificate-card">
-              <a class="certificate-preview" href="assets/sertifikat/dicoding-dasar-data-science.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Dicoding Belajar Dasar Data Science certificate">
-                <img src="assets/sertifikat/preview/dicoding-dasar-data-science-thumb.webp" alt="Dicoding Belajar Dasar Data Science certificate preview" loading="lazy" />
-              </a>
-              <div class="certificate-card-body"><span class="certificate-issuer">Dicoding</span><h3>Belajar Dasar Data Science</h3><a href="assets/sertifikat/dicoding-dasar-data-science.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
-            </article>
-
-            <article class="certificate-card">
-              <a class="certificate-preview" href="assets/sertifikat/dicoding-machine-learning-pemula.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Dicoding Belajar Machine Learning untuk Pemula certificate">
-                <img src="assets/sertifikat/preview/dicoding-machine-learning-pemula-thumb.webp" alt="Dicoding Belajar Machine Learning untuk Pemula certificate preview" loading="lazy" />
-              </a>
-              <div class="certificate-card-body"><span class="certificate-issuer">Dicoding</span><h3>Belajar Machine Learning untuk Pemula</h3><a href="assets/sertifikat/dicoding-machine-learning-pemula.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
-            </article>
-
-            <article class="certificate-card">
-              <a class="certificate-preview" href="assets/sertifikat/dicoding-dasar-sql.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Dicoding Belajar Dasar SQL certificate">
-                <img src="assets/sertifikat/preview/dicoding-dasar-sql-thumb.webp" alt="Dicoding Belajar Dasar SQL certificate preview" loading="lazy" />
-              </a>
-              <div class="certificate-card-body"><span class="certificate-issuer">Dicoding</span><h3>Belajar Dasar SQL</h3><a href="assets/sertifikat/dicoding-dasar-sql.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
-            </article>
-
-            <article class="certificate-card">
-              <a class="certificate-preview" href="assets/sertifikat/dicoding-memulai-python.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Dicoding Memulai Pemrograman dengan Python certificate">
-                <img src="assets/sertifikat/preview/dicoding-memulai-python-thumb.webp" alt="Dicoding Memulai Pemrograman dengan Python certificate preview" loading="lazy" />
-              </a>
-              <div class="certificate-card-body"><span class="certificate-issuer">Dicoding</span><h3>Memulai Pemrograman dengan Python</h3><a href="assets/sertifikat/dicoding-memulai-python.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
-            </article>
-
-            <article class="certificate-card">
-              <a class="certificate-preview" href="assets/sertifikat/findit-2026-finalis.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Find IT! 2026 National Finalist certificate">
-                <img src="assets/sertifikat/preview/findit-2026-finalis-thumb.webp" alt="Find IT! 2026 National Finalist certificate preview" loading="lazy" />
-              </a>
-              <div class="certificate-card-body"><span class="certificate-issuer">Find IT! · KMTETI FT UGM · May 2026</span><h3>National Finalist — UX Competition</h3><a href="assets/sertifikat/findit-2026-finalis.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
-            </article>
-
-            <article class="certificate-card">
-              <a class="certificate-preview" href="assets/sertifikat/findit-2026-best-video.jpg" target="_blank" rel="noopener noreferrer" aria-label="View Find IT! 2026 Best Video Award certificate">
-                <img src="assets/sertifikat/preview/findit-2026-best-video-thumb.webp" alt="Find IT! 2026 Best Video Award certificate preview" loading="lazy" />
-              </a>
-              <div class="certificate-card-body"><span class="certificate-issuer">Find IT! · KMTETI FT UGM · May 2026</span><h3>Best Video Award</h3><a href="assets/sertifikat/findit-2026-best-video.jpg" target="_blank" rel="noopener noreferrer">View award ↗</a></div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================================================================
-           06 — SHELVES: A REAL DIGITAL GARDEN (Tania Rascia Categorized Library)
-           =================================================================== -->
-      <section class="section-shelves" id="shelves">
-        <div class="container">
-          <div class="shelves-intro-wrap">
-            <div class="section-editorial-header" style="margin-bottom: 0;">
-              <span class="section-label">02 / Digital Garden</span>
-              <h2 class="section-title">Shelves</h2>
-              <p class="section-desc">
-                A collection of tutorials, references, notes, experiments, and deep dives from my journey through design and software engineering.
-              </p>
-            </div>
-
-            <!-- Instant Search Input -->
-            <div class="shelves-search-wrap">
-              <svg aria-hidden="true" class="shelves-search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="11" cy="11" r="8"></circle>
-                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              </svg>
-              <input type="search" id="shelvesSearch" class="shelves-search-input" placeholder="Search notes by keyword, tag..." aria-label="Search shelves notes" />
-            </div>
-          </div>
-
-          <!-- The Dynamic Shelf Categories (01. Fundamentals, 02. Deep Dives, 03. Rebuilding the Wheel, 04. Creative Practice) -->
-          <div class="shelves-catalog" id="shelvesCatalog">
-            <!-- Populated via script.js -->
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================================================================
-           07 — FEATURED NOTES & WRITING
-           =================================================================== -->
-      <section class="section-notes" id="notes">
-        <div class="container">
-          <div class="section-editorial-header">
-            <span class="section-label">03 / Writing &amp; Retrospectives</span>
-            <h2 class="section-title">Featured Notes</h2>
-            <p class="section-desc">
-              Long-form technical essays and project retrospectives examining architectural decisions, zero-knowledge security proofs, and workflow models.
-            </p>
-          </div>
-
-          <div class="notes-stream">
-            <article class="note-card-editorial">
-              <span class="note-date-label">November 2026 · Systems &amp; Cryptography</span>
-              <h3 class="note-title">Eliminating Shared Secrets: Zero-Password Hardware Authentication via ECDSA P-256</h3>
-              <p class="note-summary">
-                A technical deep dive into leveraging non-exportable hardware keys inside the Android Trusted Execution Environment (TEE) to sign cryptographic server challenges.
-              </p>
-              <button class="btn-case-study note-link-action" data-article-id="hw-bound-auth" type="button">Read Note &rarr;</button>
-            </article>
-
-            <article class="note-card-editorial">
-              <span class="note-date-label">October 2026 · Broadcast Systems</span>
-              <h3 class="note-title">Real-Time Deterministic LAN State Synchronization for Broadcast Overlays</h3>
-              <p class="note-summary">
-                Engineering a sub-16ms Socket.IO LAN event loop with atomic POSIX file persistence to synchronize transparent 1080p OBS overlays with zero reload flashes.
-              </p>
-              <button class="btn-case-study note-link-action" data-article-id="realtime-socket-state" type="button">Read Note &rarr;</button>
-            </article>
-
-            <article class="note-card-editorial">
-              <span class="note-date-label">October 2026 · Enterprise UI</span>
-              <h3 class="note-title">Hierarchical Design Tokens &amp; State Variants in High-Density Enterprise Software</h3>
-              <p class="note-summary">
-                Methodology for structuring Figma design token primitives, semantic bindings, and interactive component states for administrative platforms.
-              </p>
-              <button class="btn-case-study note-link-action" data-article-id="design-systems-enterprise" type="button">Read Note &rarr;</button>
-            </article>
-          </div>
-        </div>
-      </section>
 
       <!-- ===================================================================
            08 — ABOUT ME (Editorial Simplicity)
@@ -820,7 +664,7 @@
 
             <div class="about-content-wrap">
               <div class="section-editorial-header" style="margin-bottom: 0;">
-                <span class="section-label">04 / Identity</span>
+                <span class="section-label">03 / Identity</span>
                 <h2 class="section-title">About Me</h2>
               </div>
 
@@ -852,13 +696,14 @@
         </div>
       </section>
 
+
       <!-- ===================================================================
            09 — EXPERIENCE & RESEARCH TIMELINE
            =================================================================== -->
       <section class="section-experience" id="experience">
         <div class="container">
           <div class="section-editorial-header">
-            <span class="section-label">05 / Milestones</span>
+            <span class="section-label">04 / Milestones</span>
             <h2 class="section-title">Experience &amp; Research</h2>
             <p class="section-desc">
               Verified academic research, software architecture milestones, and competition achievements.
@@ -913,13 +758,14 @@
         </div>
       </section>
 
+
       <!-- ===================================================================
            10 — SKILLS (Typography-Driven Directory)
            =================================================================== -->
       <section class="section-skills" id="skills">
         <div class="container">
           <div class="section-editorial-header">
-            <span class="section-label">06 / Capabilities</span>
+            <span class="section-label">05 / Capabilities</span>
             <h2 class="section-title">Technical &amp; Creative Skills</h2>
             <p class="section-desc">
               Tools, frameworks, and methodologies grounded in verified projects and production codebases.
@@ -972,13 +818,201 @@
         </div>
       </section>
 
+
+      <section class="section-certificates" id="certificates">
+        <div class="container">
+          <div class="section-editorial-header">
+            <span class="section-label">06 / Credentials &amp; Awards</span>
+            <h2 class="section-title">Certificates</h2>
+            <p class="section-desc">
+              A collection of course certificates and competition awards. Open any card to view its source document.
+            </p>
+          </div>
+
+          <div class="work-filter-bar cert-filter-bar" role="group" aria-label="Certificate category filters">
+            <button class="filter-btn active" data-cert-filter="all" type="button" aria-pressed="true">All (12)</button>
+            <button class="filter-btn" data-cert-filter="awards" type="button" aria-pressed="false">Awards (2)</button>
+            <button class="filter-btn" data-cert-filter="ai" type="button" aria-pressed="false">AI &amp; Data (7)</button>
+            <button class="filter-btn" data-cert-filter="engineering" type="button" aria-pressed="false">Engineering (3)</button>
+          </div>
+
+          <div class="certificate-grid" id="certificateGrid">
+            <article class="certificate-card" data-cert-cat="awards">
+              <a class="certificate-preview" href="assets/sertifikat/findit-2026-best-video.webp" target="_blank" rel="noopener noreferrer" aria-label="View Find IT! 2026 Best Video Award certificate">
+                <img src="assets/sertifikat/preview/findit-2026-best-video-thumb.webp" alt="Find IT! 2026 Best Video Award certificate preview" loading="lazy" decoding="async" />
+              </a>
+              <div class="certificate-card-body"><span class="certificate-issuer">Find IT! · KMTETI FT UGM · May 2026</span><h3>Best Video Award</h3><a href="assets/sertifikat/findit-2026-best-video.webp" target="_blank" rel="noopener noreferrer">View award ↗</a></div>
+            </article>
+
+            <article class="certificate-card" data-cert-cat="awards">
+              <a class="certificate-preview" href="assets/sertifikat/findit-2026-finalis.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Find IT! 2026 National Finalist certificate">
+                <img src="assets/sertifikat/preview/findit-2026-finalis-thumb.webp" alt="Find IT! 2026 National Finalist certificate preview" loading="lazy" decoding="async" />
+              </a>
+              <div class="certificate-card-body"><span class="certificate-issuer">Find IT! · KMTETI FT UGM · May 2026</span><h3>National Finalist — UX Competition</h3><a href="assets/sertifikat/findit-2026-finalis.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
+            </article>
+
+            <article class="certificate-card" data-cert-cat="ai">
+              <a class="certificate-preview" href="assets/sertifikat/ibm-build-an-ai-agent.pdf" target="_blank" rel="noopener noreferrer" aria-label="View IBM SkillsBuild Build an AI Agent certificate">
+                <img src="assets/sertifikat/preview/ibm-build-an-ai-agent-thumb.webp" alt="IBM SkillsBuild Build an AI Agent certificate preview" loading="lazy" decoding="async" />
+              </a>
+              <div class="certificate-card-body"><span class="certificate-issuer">IBM SkillsBuild · Oct 2026</span><h3>Intelligent by Design: Build an AI Agent</h3><a href="assets/sertifikat/ibm-build-an-ai-agent.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
+            </article>
+
+            <article class="certificate-card" data-cert-cat="ai">
+              <a class="certificate-preview" href="assets/sertifikat/ibm-introduction-to-llm.pdf" target="_blank" rel="noopener noreferrer" aria-label="View IBM SkillsBuild Introduction to Large Language Models certificate">
+                <img src="assets/sertifikat/preview/ibm-introduction-to-llm-thumb.webp" alt="IBM SkillsBuild Introduction to Large Language Models certificate preview" loading="lazy" decoding="async" />
+              </a>
+              <div class="certificate-card-body"><span class="certificate-issuer">IBM SkillsBuild · Oct 2026</span><h3>Introduction to Large Language Models</h3><a href="assets/sertifikat/ibm-introduction-to-llm.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
+            </article>
+
+            <article class="certificate-card" data-cert-cat="ai">
+              <a class="certificate-preview" href="assets/sertifikat/komdigi-2026-nocode-studio.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Komdigi Kecerdasan Artifisial No-Code Studio certificate">
+                <img src="assets/sertifikat/preview/komdigi-2026-nocode-studio-thumb.webp" alt="Komdigi Kecerdasan Artifisial No-Code Studio certificate preview" loading="lazy" decoding="async" />
+              </a>
+              <div class="certificate-card-body"><span class="certificate-issuer">BBLSDM Komdigi · Oct 2026</span><h3>Kecerdasan Artifisial No-Code Studio</h3><a href="assets/sertifikat/komdigi-2026-nocode-studio.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
+            </article>
+
+            <article class="certificate-card" data-cert-cat="ai">
+              <a class="certificate-preview" href="assets/sertifikat/ibm-getting-started-data.pdf" target="_blank" rel="noopener noreferrer" aria-label="View IBM SkillsBuild Getting Started with Data certificate">
+                <img src="assets/sertifikat/preview/ibm-getting-started-data-thumb.webp" alt="IBM SkillsBuild Getting Started with Data certificate preview" loading="lazy" decoding="async" />
+              </a>
+              <div class="certificate-card-body"><span class="certificate-issuer">IBM SkillsBuild · Oct 2026</span><h3>Getting Started with Data</h3><a href="assets/sertifikat/ibm-getting-started-data.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
+            </article>
+
+            <article class="certificate-card" data-cert-cat="engineering">
+              <a class="certificate-preview" href="assets/sertifikat/ibm-lab-troubleshoot-code.pdf" target="_blank" rel="noopener noreferrer" aria-label="View IBM SkillsBuild Troubleshoot Your Code certificate">
+                <img src="assets/sertifikat/preview/ibm-lab-troubleshoot-code-thumb.webp" alt="IBM SkillsBuild Troubleshoot Your Code Using IBM Bob certificate preview" loading="lazy" decoding="async" />
+              </a>
+              <div class="certificate-card-body"><span class="certificate-issuer">IBM SkillsBuild · Oct 2026</span><h3>Lab: Troubleshoot Your Code Using IBM Bob</h3><a href="assets/sertifikat/ibm-lab-troubleshoot-code.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
+            </article>
+
+            <article class="certificate-card" data-cert-cat="ai">
+              <a class="certificate-preview" href="assets/sertifikat/dicoding-fundamental-analisis-data.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Dicoding Belajar Fundamental Analisis Data certificate">
+                <img src="assets/sertifikat/preview/dicoding-fundamental-analisis-data-thumb.webp" alt="Dicoding Belajar Fundamental Analisis Data certificate preview" loading="lazy" decoding="async" />
+              </a>
+              <div class="certificate-card-body"><span class="certificate-issuer">Dicoding · Oct 2026</span><h3>Belajar Fundamental Analisis Data</h3><a href="assets/sertifikat/dicoding-fundamental-analisis-data.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
+            </article>
+
+            <article class="certificate-card" data-cert-cat="ai">
+              <a class="certificate-preview" href="assets/sertifikat/dicoding-dasar-data-science.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Dicoding Belajar Dasar Data Science certificate">
+                <img src="assets/sertifikat/preview/dicoding-dasar-data-science-thumb.webp" alt="Dicoding Belajar Dasar Data Science certificate preview" loading="lazy" decoding="async" />
+              </a>
+              <div class="certificate-card-body"><span class="certificate-issuer">Dicoding</span><h3>Belajar Dasar Data Science</h3><a href="assets/sertifikat/dicoding-dasar-data-science.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
+            </article>
+
+            <article class="certificate-card" data-cert-cat="ai">
+              <a class="certificate-preview" href="assets/sertifikat/dicoding-machine-learning-pemula.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Dicoding Belajar Machine Learning untuk Pemula certificate">
+                <img src="assets/sertifikat/preview/dicoding-machine-learning-pemula-thumb.webp" alt="Dicoding Belajar Machine Learning untuk Pemula certificate preview" loading="lazy" decoding="async" />
+              </a>
+              <div class="certificate-card-body"><span class="certificate-issuer">Dicoding</span><h3>Belajar Machine Learning untuk Pemula</h3><a href="assets/sertifikat/dicoding-machine-learning-pemula.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
+            </article>
+
+            <article class="certificate-card" data-cert-cat="engineering">
+              <a class="certificate-preview" href="assets/sertifikat/dicoding-dasar-sql.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Dicoding Belajar Dasar SQL certificate">
+                <img src="assets/sertifikat/preview/dicoding-dasar-sql-thumb.webp" alt="Dicoding Belajar Dasar SQL certificate preview" loading="lazy" decoding="async" />
+              </a>
+              <div class="certificate-card-body"><span class="certificate-issuer">Dicoding</span><h3>Belajar Dasar SQL</h3><a href="assets/sertifikat/dicoding-dasar-sql.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
+            </article>
+
+            <article class="certificate-card" data-cert-cat="engineering">
+              <a class="certificate-preview" href="assets/sertifikat/dicoding-memulai-python.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Dicoding Memulai Pemrograman dengan Python certificate">
+                <img src="assets/sertifikat/preview/dicoding-memulai-python-thumb.webp" alt="Dicoding Memulai Pemrograman dengan Python certificate preview" loading="lazy" decoding="async" />
+              </a>
+              <div class="certificate-card-body"><span class="certificate-issuer">Dicoding</span><h3>Memulai Pemrograman dengan Python</h3><a href="assets/sertifikat/dicoding-memulai-python.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
+            </article>
+          </div>
+
+          <div class="section-expand-row">
+            <button id="toggleMoreCerts" class="btn-editorial-secondary" type="button" aria-expanded="false">Show all 12 certificates</button>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ===================================================================
+           06 — SHELVES: A REAL DIGITAL GARDEN (Tania Rascia Categorized Library)
+           =================================================================== -->
+      <section class="section-shelves" id="shelves">
+        <div class="container">
+          <div class="shelves-intro-wrap">
+            <div class="section-editorial-header" style="margin-bottom: 0;">
+              <span class="section-label">07 / Digital Garden</span>
+              <h2 class="section-title">Shelves</h2>
+              <p class="section-desc">
+                A collection of tutorials, references, notes, experiments, and deep dives from my journey through design and software engineering.
+              </p>
+            </div>
+
+            <!-- Instant Search Input -->
+            <div class="shelves-search-wrap">
+              <svg aria-hidden="true" class="shelves-search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input type="search" id="shelvesSearch" class="shelves-search-input" placeholder="Search notes by keyword, tag..." aria-label="Search shelves notes" />
+            </div>
+          </div>
+
+          <!-- The Dynamic Shelf Categories (01. Fundamentals, 02. Deep Dives, 03. Rebuilding the Wheel, 04. Creative Practice) -->
+          <div class="shelves-catalog" id="shelvesCatalog">
+            <!-- Populated via script.js -->
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ===================================================================
+           07 — FEATURED NOTES & WRITING
+           =================================================================== -->
+      <section class="section-notes" id="notes">
+        <div class="container">
+          <div class="section-editorial-header">
+            <span class="section-label">08 / Writing &amp; Retrospectives</span>
+            <h2 class="section-title">Featured Notes</h2>
+            <p class="section-desc">
+              Long-form technical essays and project retrospectives examining architectural decisions, zero-knowledge security proofs, and workflow models.
+            </p>
+          </div>
+
+          <div class="notes-stream">
+            <article class="note-card-editorial">
+              <span class="note-date-label">November 2026 · Systems &amp; Cryptography</span>
+              <h3 class="note-title">Eliminating Shared Secrets: Zero-Password Hardware Authentication via ECDSA P-256</h3>
+              <p class="note-summary">
+                A technical deep dive into leveraging non-exportable hardware keys inside the Android Trusted Execution Environment (TEE) to sign cryptographic server challenges.
+              </p>
+              <button class="btn-case-study note-link-action" data-article-id="hw-bound-auth" type="button">Read Note &rarr;</button>
+            </article>
+
+            <article class="note-card-editorial">
+              <span class="note-date-label">October 2026 · Broadcast Systems</span>
+              <h3 class="note-title">Real-Time Deterministic LAN State Synchronization for Broadcast Overlays</h3>
+              <p class="note-summary">
+                Engineering a sub-16ms Socket.IO LAN event loop with atomic POSIX file persistence to synchronize transparent 1080p OBS overlays with zero reload flashes.
+              </p>
+              <button class="btn-case-study note-link-action" data-article-id="realtime-socket-state" type="button">Read Note &rarr;</button>
+            </article>
+
+            <article class="note-card-editorial">
+              <span class="note-date-label">October 2026 · Enterprise UI</span>
+              <h3 class="note-title">Hierarchical Design Tokens &amp; State Variants in High-Density Enterprise Software</h3>
+              <p class="note-summary">
+                Methodology for structuring Figma design token primitives, semantic bindings, and interactive component states for administrative platforms.
+              </p>
+              <button class="btn-case-study note-link-action" data-article-id="design-systems-enterprise" type="button">Read Note &rarr;</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+
       <!-- ===================================================================
            11 — CONTACT (Minimalist, High-Impact)
            =================================================================== -->
       <section class="section-contact" id="contact">
         <div class="container">
           <div class="contact-editorial-box">
-            <span class="section-label">07 / Connect</span>
+            <span class="section-label">09 / Connect</span>
             <h2 class="contact-headline">Have an idea worth building? Let&rsquo;s create something meaningful.</h2>
             <p class="contact-subtext">
               I am open to web development, automation, interface design, and security research collaborations.
@@ -1073,6 +1107,15 @@
       </div>
     </dialog>
 
+    <!-- Image Lightbox Dialog -->
+    <dialog id="imageLightbox" class="image-lightbox-dialog" aria-label="Image preview">
+      <div class="lightbox-frame">
+        <button id="lightboxClose" class="dialog-close-btn lightbox-close-btn" type="button" aria-label="Close image preview">&times;</button>
+        <img id="lightboxImg" src="" alt="" />
+        <p id="lightboxCaption" class="lightbox-caption"></p>
+      </div>
+    </dialog>
+
     <!-- Floating Back to Top -->
     <button id="backToTopBtn" class="back-to-top-btn" type="button" aria-label="Back to top" hidden>
       <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -1081,6 +1124,6 @@
     </button>
 
     <!-- Core Script Engine with Cache-Buster -->
-    <script src="./script.js?v=20261214-v12"></script>
+    <script src="./script.js?v=20261214-v13"></script>
   </body>
 </html>
