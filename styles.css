@@ -1725,6 +1725,36 @@ button:active {
   gap: 6px;
 }
 
+.dialog-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dialog-share-btn {
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  height: 32px;
+  padding: 0 10px;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.dialog-share-btn:hover,
+.dialog-share-btn.is-copied {
+  color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  background: var(--accent-tint);
+}
+
 .dialog-close-btn {
   background: transparent;
   border: 1px solid var(--border-color);
@@ -1745,6 +1775,38 @@ button:active {
   color: var(--text-primary);
   border-color: var(--text-primary);
   background: var(--bg-subtle);
+}
+
+/* Floating Back-to-Top Button */
+.back-to-top-btn {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 90;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background: var(--header-surface);
+  backdrop-filter: blur(10px);
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 6px 18px var(--shadow-neutral);
+  transition: color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast), background-color var(--transition-fast);
+}
+
+.back-to-top-btn[hidden] {
+  display: none;
+}
+
+.back-to-top-btn:hover {
+  color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  background: var(--bg-surface);
+  transform: translateY(-2px);
 }
 
 .dialog-body {

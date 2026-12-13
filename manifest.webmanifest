@@ -1,0 +1,17 @@
+{
+  "name": "Abhipraya — Designer × Coder & Digital Garden",
+  "short_name": "Abhipraya",
+  "description": "Personal portfolio and digital garden of Abdillah Abhipraya Abrar — Product Designer & Software Engineer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F8FB",
+  "theme_color": "#285DCA",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

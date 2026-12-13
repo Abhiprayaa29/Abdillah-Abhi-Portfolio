@@ -9,3 +9,13 @@ Thumbs.db
 # database_id on your machine; it should not be committed
 wrangler.toml
 .wrangler/
+
+# local tooling / audit artifacts
+.hallmark/
+anti-slop/
+
+# raw unreferenced source videos (exceed Cloudflare Pages 25 MB limit;
+# compressed web-ready copies are tracked under assets/videos/event-*.mp4)
+assets/videos/Motion.mp4
+assets/videos/Sequence1.mp4
+assets/videos/Sequence 3.mp4

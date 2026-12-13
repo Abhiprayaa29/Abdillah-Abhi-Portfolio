@@ -24,11 +24,11 @@ const projectsData = {
     "result": "Production-ready, frozen reference implementation with zero-password hardware authentication and mathematically verifiable asset attribution.",
     "stack": ["React 19", "FastAPI", "PostgreSQL", "Android Keystore", "XChaCha20", "Ed25519", "Docker"],
     "github": "https://github.com/Abhiprayaa29/IPGuard",
-    "image": "assets/projects/ipguard/ipguard-vault.png",
+    "image": "assets/projects/ipguard/ipguard-vault.webp",
     "gallery": [
-      { "src": "assets/projects/ipguard/ipguard-vault.png", "alt": "IPGuard encrypted asset vault console showing active files and cryptographic status" },
-      { "src": "assets/projects/ipguard/ipguard-verify-modal.png", "alt": "IPGuard cryptographic verification modal validating Ed25519 signature" },
-      { "src": "assets/projects/ipguard/ipguard-auth-request.png", "alt": "IPGuard Android mobile authenticator showing biometric challenge prompt" }
+      { "src": "assets/projects/ipguard/ipguard-vault.webp", "alt": "IPGuard encrypted asset vault console showing active files and cryptographic status" },
+      { "src": "assets/projects/ipguard/ipguard-verify-modal.webp", "alt": "IPGuard cryptographic verification modal validating Ed25519 signature" },
+      { "src": "assets/projects/ipguard/ipguard-auth-request.webp", "alt": "IPGuard Android mobile authenticator showing biometric challenge prompt" }
     ]
   },
   "mlbb": {
@@ -64,11 +64,11 @@ const projectsData = {
     "result": "Deployed live on Streamlit Community Cloud with verified statistical insights driving optimal fleet rebalancing recommendations.",
     "stack": ["Python", "Streamlit", "Pandas", "Plotly", "Data Analytics", "Seaborn"],
     "github": "https://github.com/Abhiprayaa29/bike-sharing-dashboard",
-    "image": "assets/projects/bike-sharing/bike-sharing-plot-1.png",
+    "image": "assets/projects/bike-sharing/bike-sharing-plot-1.webp",
     "gallery": [
-      { "src": "assets/projects/bike-sharing/bike-sharing-plot-1.png", "alt": "Hourly rental demand curve: Working days peak at 08:00 & 17:00 vs weekend leisure plateau" },
-      { "src": "assets/projects/bike-sharing/bike-sharing-plot-3.png", "alt": "Correlation between ambient temperature and daily rental volume with weather condition clustering (r=0.63)" },
-      { "src": "assets/projects/bike-sharing/bike-sharing-plot-5.png", "alt": "Seasonal demand distribution and quantile binning segmentation" }
+      { "src": "assets/projects/bike-sharing/bike-sharing-plot-1.webp", "alt": "Hourly rental demand curve: Working days peak at 08:00 & 17:00 vs weekend leisure plateau" },
+      { "src": "assets/projects/bike-sharing/bike-sharing-plot-3.webp", "alt": "Correlation between ambient temperature and daily rental volume with weather condition clustering (r=0.63)" },
+      { "src": "assets/projects/bike-sharing/bike-sharing-plot-5.webp", "alt": "Seasonal demand distribution and quantile binning segmentation" }
     ]
   },
   "happy-budgeting": {
@@ -84,11 +84,11 @@ const projectsData = {
     "result": "Approved institutional blueprint and interactive prototype adopted for institutional financial platform development.",
     "stack": ["Figma", "DFD 0-3", "SRS", "Workflow Modeling", "Design Systems"],
     "github": "https://github.com/Abhiprayaa29",
-    "image": "assets/projects/happy-budgeting/budgeting-dashboard.png",
+    "image": "assets/projects/happy-budgeting/budgeting-dashboard.webp",
     "gallery": [
-      { "src": "assets/projects/happy-budgeting/budgeting-dashboard.png", "alt": "Institutional Financial Management System dashboard layout" },
-      { "src": "assets/projects/happy-budgeting/budgeting-approval-list.png", "alt": "Multi-tier approval verification queue and status tracker" },
-      { "src": "assets/projects/happy-budgeting/budgeting-dfd-level2.png", "alt": "Hierarchical Data Flow Diagram Level 2 verification architecture" }
+      { "src": "assets/projects/happy-budgeting/budgeting-dashboard.webp", "alt": "Institutional Financial Management System dashboard layout" },
+      { "src": "assets/projects/happy-budgeting/budgeting-approval-list.webp", "alt": "Multi-tier approval verification queue and status tracker" },
+      { "src": "assets/projects/happy-budgeting/budgeting-dfd-level2.webp", "alt": "Hierarchical Data Flow Diagram Level 2 verification architecture" }
     ]
   },
   "spada-bot": {
@@ -104,9 +104,9 @@ const projectsData = {
     "result": "Zero-maintenance personal academic notification pipeline with sub-second message delivery.",
     "stack": ["Python", "FastAPI", "Telegram Bot API", "Asyncio", "SQLite"],
     "github": "https://github.com/Abhiprayaa29/bot_spada",
-    "image": "assets/projects/spada-bot/spada-bot-preview.png",
+    "image": "assets/projects/spada-bot/spada-bot-preview.webp",
     "gallery": [
-      { "src": "assets/projects/spada-bot/spada-bot-preview.png", "alt": "SPADA Telegram Bot automated academic notification card and system architecture" }
+      { "src": "assets/projects/spada-bot/spada-bot-preview.webp", "alt": "SPADA Telegram Bot automated academic notification card and system architecture" }
     ]
   },
   "simple-ar": {
@@ -140,9 +140,9 @@ const projectsData = {
     "result": "Functional end-to-end rental management platform for photography enthusiasts in Yogyakarta.",
     "stack": ["PHP", "MySQL", "Bootstrap", "JavaScript", "HTML/CSS"],
     "github": "https://github.com/Abhiprayaa29/ProjectPemogramanWeb-Abdillah-Abhi",
-    "image": "assets/jogjalensa-malioboro-small.jpg",
+    "image": "assets/jogjalensa-malioboro-small.webp",
     "gallery": [
-      { "src": "assets/jogjalensa-malioboro-small.jpg", "alt": "JogjaLensa photography catalog preview" }
+      { "src": "assets/jogjalensa-malioboro-small.webp", "alt": "JogjaLensa photography catalog preview" }
     ]
   },
   "cerberus": {
@@ -178,9 +178,9 @@ const projectsData = {
     "result": "Awarded Winner: Best Video Award and selected as National Finalist at Find IT! 2026 (KMTETI Fakultas Teknik UGM).",
     "stack": ["Figma", "User Research", "UCD", "Heuristic Evaluation", "Usability Testing"],
     "github": "https://github.com/Abhiprayaa29",
-    "image": "assets/sertifikat/findit-2026-best-video.jpg",
+    "image": "assets/sertifikat/findit-2026-best-video.webp",
     "gallery": [
-      { "src": "assets/sertifikat/findit-2026-best-video.jpg", "alt": "Official Best Video Winner Certificate, UX Competition Find IT! 2026, KMTETI FT UGM" },
+      { "src": "assets/sertifikat/findit-2026-best-video.webp", "alt": "Official Best Video Winner Certificate, UX Competition Find IT! 2026, KMTETI FT UGM" },
       { "src": "assets/sertifikat/preview/findit-2026-finalis-full.webp", "alt": "National Finalist Certificate, Future Innovation and Discovery IT! 2026" }
     ]
   }
@@ -562,80 +562,107 @@ function initWorkSection() {
     });
   });
 
+  let activeProjectId = null;
+
+  function openProjectCaseStudy(projId, updateHash = true) {
+    const data = projectsData[projId];
+    if (!data || !projectDialog || !dialogBody) return;
+    activeProjectId = projId;
+
+    const galleryHtml = (data.gallery || []).map(item => `
+      <figure style="margin: 20px 0;">
+        <img src="${item.src}" alt="${item.alt}" style="width: 100%; border: 1px solid var(--border-color); border-radius: 4px;" loading="lazy" decoding="async">
+        <figcaption style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 6px;">${item.alt}</figcaption>
+      </figure>
+    `).join('');
+
+    dialogBody.innerHTML = `
+      <article class="article-reader-container">
+        <div class="project-meta-eyebrow" style="margin-bottom: 8px;">
+          <span class="discipline-tag">${data.discipline.toUpperCase()}</span>
+          <span>·</span>
+          <span>${data.status}</span>
+        </div>
+        <h2 class="article-headline" id="projectDialogTitle">${data.title}</h2>
+        <div class="article-metadata-strip">
+          <span><strong>Role:</strong> ${data.role}</span>
+        </div>
+
+        <div class="article-content">
+          <h3>Problem Statement</h3>
+          <p>${data.problem}</p>
+
+          <h3>Core Contribution</h3>
+          <p>${data.contribution}</p>
+
+          ${data.engineering ? `
+            <h3>Engineering Architecture</h3>
+            <p>${data.engineering}</p>
+          ` : ''}
+
+          ${data.design ? `
+            <h3>Design & User Experience</h3>
+            <p>${data.design}</p>
+          ` : ''}
+
+          <h3>Key Challenges & Breakthroughs</h3>
+          <p>${data.challenge}</p>
+
+          <h3>Outcome & Results</h3>
+          <p>${data.result}</p>
+
+          ${galleryHtml ? `<h3>Visual Artifacts</h3>${galleryHtml}` : ''}
+
+          <h3>Technology Stack</h3>
+          <div class="project-tech-stack" style="margin-top: 12px;">
+            ${data.stack.map(s => `<span class="tech-tag">${s}</span>`).join('')}
+          </div>
+
+          ${data.github ? `
+            <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+              <a href="${data.github}" target="_blank" rel="noopener noreferrer" class="btn-editorial-primary">
+                View Repository on GitHub ↗
+              </a>
+            </div>
+          ` : ''}
+        </div>
+      </article>
+    `;
+
+    dialogBody.scrollTop = 0;
+    projectDialog.scrollTop = 0;
+    if (updateHash && window.location.hash !== `#project=${projId}`) {
+      history.replaceState(null, '', `#project=${projId}`);
+    }
+    if (!projectDialog.open) projectDialog.showModal();
+  }
+
+  window.openProjectCaseStudy = openProjectCaseStudy;
+
   // Open Case Study Modal
   document.querySelectorAll('.btn-case-study').forEach(btn => {
     btn.addEventListener('click', () => {
-      const projId = btn.dataset.project;
-      const data = projectsData[projId];
-      if (!data || !projectDialog || !dialogBody) return;
-
-      const galleryHtml = (data.gallery || []).map(item => `
-        <figure style="margin: 20px 0;">
-          <img src="${item.src}" alt="${item.alt}" style="width: 100%; border: 1px solid var(--border-color); border-radius: 4px;" loading="lazy">
-          <figcaption style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); margin-top: 6px;">${item.alt}</figcaption>
-        </figure>
-      `).join('');
-
-      dialogBody.innerHTML = `
-        <article class="article-reader-container">
-          <div class="project-meta-eyebrow" style="margin-bottom: 8px;">
-            <span class="discipline-tag">${data.discipline.toUpperCase()}</span>
-            <span>·</span>
-            <span>${data.status}</span>
-          </div>
-          <h2 class="article-headline" id="projectDialogTitle">${data.title}</h2>
-          <div class="article-metadata-strip">
-            <span><strong>Role:</strong> ${data.role}</span>
-          </div>
-
-          <div class="article-content">
-            <h3>Problem Statement</h3>
-            <p>${data.problem}</p>
-
-            <h3>Core Contribution</h3>
-            <p>${data.contribution}</p>
-
-            ${data.engineering ? `
-              <h3>Engineering Architecture</h3>
-              <p>${data.engineering}</p>
-            ` : ''}
-
-            ${data.design ? `
-              <h3>Design & User Experience</h3>
-              <p>${data.design}</p>
-            ` : ''}
-
-            <h3>Key Challenges & Breakthroughs</h3>
-            <p>${data.challenge}</p>
-
-            <h3>Outcome & Results</h3>
-            <p>${data.result}</p>
-
-            <h3>Visual Artifacts</h3>
-            ${galleryHtml}
-
-            <h3>Technology Stack</h3>
-            <div class="project-tech-stack" style="margin-top: 12px;">
-              ${data.stack.map(s => `<span class="tech-tag">${s}</span>`).join('')}
-            </div>
-
-            ${data.github ? `
-              <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-color);">
-                <a href="${data.github}" target="_blank" rel="noopener noreferrer" class="btn-editorial-primary">
-                  View Repository on GitHub ↗
-                </a>
-              </div>
-            ` : ''}
-          </div>
-        </article>
-      `;
-
-      projectDialog.showModal();
+      openProjectCaseStudy(btn.dataset.project, true);
     });
   });
 
+  const projectShare = document.getElementById('projectDialogShare');
+  if (projectShare) {
+    projectShare.addEventListener('click', () => {
+      if (!activeProjectId) return;
+      const url = `${window.location.origin}${window.location.pathname}#project=${activeProjectId}`;
+      copyShareLink(url, projectShare);
+    });
+  }
+
   if (dialogClose && projectDialog) {
     dialogClose.addEventListener('click', () => projectDialog.close());
+    projectDialog.addEventListener('close', () => {
+      activeProjectId = null;
+      if (window.location.hash.startsWith('#project=')) {
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+      }
+    });
     projectDialog.addEventListener('click', (e) => {
       const rect = projectDialog.getBoundingClientRect();
       if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) {
@@ -719,13 +746,16 @@ function renderShelvesCatalog(searchQuery = '') {
   });
 }
 
-function openArticleReader(noteId) {
+let activeArticleId = null;
+
+function openArticleReader(noteId, updateHash = true) {
   const note = shelvesData.find(n => n.id === noteId);
   const dialog = document.getElementById('shelfDialog');
   const body = document.getElementById('shelfDialogBody');
   const breadcrumb = document.getElementById('shelfDialogBreadcrumb');
 
   if (!note || !dialog || !body) return;
+  activeArticleId = noteId;
 
   if (breadcrumb) {
     breadcrumb.innerHTML = `<span>Shelves</span> <span>/</span> <span>${note.shelf}</span>`;
@@ -781,14 +811,14 @@ function openArticleReader(noteId) {
       <div class="article-footer-nav">
         <div>
           ${prevNote ? `
-            <button class="article-nav-btn" onclick="openArticleReader('${prevNote.id}')">
+            <button type="button" class="article-nav-btn" data-article-id="${prevNote.id}">
               ← Previous: ${prevNote.title.slice(0, 32)}...
             </button>
           ` : ''}
         </div>
         <div>
           ${nextNote ? `
-            <button class="article-nav-btn" onclick="openArticleReader('${nextNote.id}')">
+            <button type="button" class="article-nav-btn" data-article-id="${nextNote.id}">
               Next: ${nextNote.title.slice(0, 32)}... →
             </button>
           ` : ''}
@@ -797,10 +827,15 @@ function openArticleReader(noteId) {
     </article>
   `;
 
-  dialog.showModal();
+  body.scrollTop = 0;
+  dialog.scrollTop = 0;
+  if (updateHash && window.location.hash !== `#article=${noteId}`) {
+    history.replaceState(null, '', `#article=${noteId}`);
+  }
+  if (!dialog.open) dialog.showModal();
 }
 
-// Make openArticleReader available globally for prev/next buttons
+// Make openArticleReader available globally
 window.openArticleReader = openArticleReader;
 
 function initShelves() {
@@ -814,9 +849,39 @@ function initShelves() {
   }
 
   const shelfDialog = document.getElementById('shelfDialog');
+  const shelfBody = document.getElementById('shelfDialogBody');
   const shelfClose = document.getElementById('shelfDialogClose');
+  const shelfShare = document.getElementById('shelfDialogShare');
+
+  if (shelfBody) {
+    shelfBody.addEventListener('click', (e) => {
+      const navBtn = e.target.closest('button[data-article-id]');
+      if (navBtn) openArticleReader(navBtn.dataset.articleId, true);
+    });
+  }
+
+  document.querySelectorAll('.note-link-action[data-article-id]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      openArticleReader(btn.dataset.articleId, true);
+    });
+  });
+
+  if (shelfShare) {
+    shelfShare.addEventListener('click', () => {
+      if (!activeArticleId) return;
+      const url = `${window.location.origin}${window.location.pathname}#article=${activeArticleId}`;
+      copyShareLink(url, shelfShare);
+    });
+  }
+
   if (shelfClose && shelfDialog) {
     shelfClose.addEventListener('click', () => shelfDialog.close());
+    shelfDialog.addEventListener('close', () => {
+      activeArticleId = null;
+      if (window.location.hash.startsWith('#article=')) {
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+      }
+    });
     shelfDialog.addEventListener('click', (e) => {
       const rect = shelfDialog.getBoundingClientRect();
       if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) {
@@ -834,17 +899,28 @@ function initThemeToggle() {
   const toggleBtn = document.getElementById('themeToggle');
   const root = document.documentElement;
 
-  // Retrieve saved theme or default to light
-  const savedTheme = localStorage.getItem('abhipraya_theme') || 'light';
-  root.setAttribute('data-theme', savedTheme);
-  updateThemeIcon(savedTheme);
+  let savedTheme = null;
+  try {
+    savedTheme = localStorage.getItem('abhipraya_theme');
+  } catch (_) {}
+
+  const initialTheme =
+    savedTheme === 'dark' || savedTheme === 'light'
+      ? savedTheme
+      : root.getAttribute('data-theme') ||
+        (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+
+  root.setAttribute('data-theme', initialTheme);
+  updateThemeIcon(initialTheme);
 
   if (toggleBtn) {
     toggleBtn.addEventListener('click', () => {
       const current = root.getAttribute('data-theme') || 'light';
       const next = current === 'dark' ? 'light' : 'dark';
       root.setAttribute('data-theme', next);
-      localStorage.setItem('abhipraya_theme', next);
+      try {
+        localStorage.setItem('abhipraya_theme', next);
+      } catch (_) {}
       updateThemeIcon(next);
     });
   }
@@ -911,6 +987,63 @@ function initMobileNavigation() {
 // 6. CONTACT COPY & VISITOR ANALYTICS
 // =============================================================================
 
+function copyShareLink(url, buttonEl) {
+  const originalLabel = buttonEl.textContent;
+  const finish = (label) => {
+    buttonEl.textContent = label;
+    buttonEl.classList.add('is-copied');
+    setTimeout(() => {
+      buttonEl.textContent = originalLabel;
+      buttonEl.classList.remove('is-copied');
+    }, 1800);
+  };
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard
+      .writeText(url)
+      .then(() => finish('Copied!'))
+      .catch(() => finish('Copy failed'));
+  } else {
+    finish('Unavailable');
+  }
+}
+
+function getOrCreateVisitorId() {
+  const KEY = 'abhi_vid';
+  const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+  let id = '';
+  try {
+    id = localStorage.getItem(KEY) || '';
+  } catch (_) {}
+
+  if (!UUID_RE.test(id)) {
+    if (window.crypto && typeof window.crypto.randomUUID === 'function') {
+      id = window.crypto.randomUUID();
+    } else {
+      id = 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, (c) => {
+        const r = (Math.random() * 16) | 0;
+        const v = c === 'x' ? r : (r & 0x3) | 0x8;
+        return v.toString(16);
+      });
+    }
+    try {
+      localStorage.setItem(KEY, id);
+    } catch (_) {}
+  }
+  return id;
+}
+
+function renderVisitorStats(data) {
+  const statsEl = document.getElementById('visitorStats');
+  if (!statsEl || !data || data.ok !== true || typeof data.totalVisits !== 'number') return;
+  const visits = data.totalVisits.toLocaleString();
+  const unique = typeof data.uniqueVisitors === 'number' ? data.uniqueVisitors.toLocaleString() : null;
+  statsEl.textContent = unique ? `${visits} visits · ${unique} unique` : `${visits} visits`;
+  if (unique) {
+    statsEl.title = `${visits} total visits from ${unique} unique visitors`;
+  }
+}
+
 function initContactAndAnalytics() {
   // Copy Email Button
   const copyBtn = document.getElementById('copyEmailBtn');
@@ -935,19 +1068,109 @@ function initContactAndAnalytics() {
     });
   }
 
-  // First-party visitor count
+  // First-party anonymous visitor count (matches functions/api/visit.js)
   try {
-    fetch('/api/visit', { method: 'POST' }).catch(() => {});
-    fetch('/api/stats')
-      .then(res => res.ok ? res.json() : null)
-      .then(data => {
-        const statsEl = document.getElementById('visitorStats');
-        if (statsEl && data && typeof data.totalVisits === 'number') {
-          statsEl.textContent = `${data.totalVisits.toLocaleString()} visits`;
+    const visitorId = getOrCreateVisitorId();
+    fetch('/api/visit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ visitorId }),
+    })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data && data.ok === true) {
+          renderVisitorStats(data);
+        } else {
+          return fetch('/api/stats')
+            .then((res) => (res.ok ? res.json() : null))
+            .then((stats) => renderVisitorStats(stats));
         }
       })
       .catch(() => {});
   } catch (_) {}
+}
+
+// =============================================================================
+// 7. VIDEO GALLERY, SCROLL-SPY, BACK-TO-TOP & DEEP LINKS
+// =============================================================================
+
+function initVideoGallery() {
+  const videos = Array.from(document.querySelectorAll('.gallery-video'));
+  if (videos.length < 2) return;
+  videos.forEach((video) => {
+    video.addEventListener('play', () => {
+      videos.forEach((other) => {
+        if (other !== video && !other.paused) other.pause();
+      });
+    });
+  });
+}
+
+function initScrollSpyAndBackToTop() {
+  const navLinks = Array.from(document.querySelectorAll('#primaryNav .nav-link[href^="#"]'));
+  const sectionMap = navLinks
+    .map((link) => {
+      const id = link.getAttribute('href').slice(1);
+      const section = document.getElementById(id);
+      return section ? { link, section } : null;
+    })
+    .filter(Boolean);
+
+  if (sectionMap.length && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          sectionMap.forEach(({ link, section }) => {
+            const isActive = section === entry.target;
+            link.classList.toggle('active', isActive);
+            if (isActive) {
+              link.setAttribute('aria-current', 'true');
+            } else {
+              link.removeAttribute('aria-current');
+            }
+          });
+        });
+      },
+      { rootMargin: '-28% 0px -58% 0px', threshold: 0 }
+    );
+    sectionMap.forEach(({ section }) => observer.observe(section));
+  }
+
+  const backToTopBtn = document.getElementById('backToTopBtn');
+  if (backToTopBtn) {
+    const toggleVisibility = () => {
+      const visible = window.scrollY > 520;
+      backToTopBtn.hidden = !visible;
+      backToTopBtn.classList.toggle('is-visible', visible);
+    };
+    window.addEventListener('scroll', toggleVisibility, { passive: true });
+    toggleVisibility();
+
+    backToTopBtn.addEventListener('click', () => {
+      const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+    });
+  }
+}
+
+function initDeepLinks() {
+  const openFromHash = () => {
+    const hash = window.location.hash || '';
+    if (hash.startsWith('#project=')) {
+      const projId = decodeURIComponent(hash.slice('#project='.length));
+      if (projectsData[projId] && typeof window.openProjectCaseStudy === 'function') {
+        window.openProjectCaseStudy(projId, false);
+      }
+    } else if (hash.startsWith('#article=')) {
+      const noteId = decodeURIComponent(hash.slice('#article='.length));
+      if (shelvesData.some((n) => n.id === noteId)) {
+        openArticleReader(noteId, false);
+      }
+    }
+  };
+  openFromHash();
+  window.addEventListener('hashchange', openFromHash);
 }
 
 // =============================================================================
@@ -960,5 +1183,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initInteractiveSplitHero();
   initWorkSection();
   initShelves();
+  initVideoGallery();
+  initScrollSpyAndBackToTop();
   initContactAndAnalytics();
+  initDeepLinks();
 });

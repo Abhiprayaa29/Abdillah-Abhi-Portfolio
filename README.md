@@ -16,7 +16,8 @@ You can also open `index.html` directly, but a local server is recommended so al
 
 ## Included
 
-- `index.html` / `styles.css` / `script.js` — validated static delivery.
+- `index.html` / `styles.css` / `script.js` / `theme-init.js` — validated static delivery with zero-flash theme initialization.
+- `404.html` / `manifest.webmanifest` — custom themed 404 page and PWA web app manifest.
 - `cv/Abhi_CV_Tech.pdf` — updated CV used by the download/view links.
 - `assets/` — project screenshots and visuals (`assets/projects/` holds the verified repository imagery used by the project section).
 - `favicon.svg` / `og.svg` / `og.png` — lightweight metadata assets (Open Graph image is 1200×630).
@@ -82,7 +83,7 @@ be done from the repository.
 Verify with:
 
 ```bash
-curl -s https://abhipraya.pages.dev/api/stats
+curl -s https://abhipraya29.my.id/api/stats
 
 # before the binding (counter off, no browser error):
 # {"ok":false,"available":false,"error":"D1 binding \"DB\" is not configured yet."}
@@ -107,7 +108,7 @@ suffix only once the `database_id` is real.
 ### Reading the numbers
 
 ```bash
-curl -s https://abhipraya.pages.dev/api/stats
+curl -s https://abhipraya29.my.id/api/stats
 ```
 
 Reset the counters (local development only - the deployed functions have no

@@ -17,6 +17,9 @@
     <meta property="og:title" content="Abhipraya — Designer × Coder & Digital Garden" />
     <meta property="og:description" content="One mind. Two disciplines. Product designer and software developer exploring interface craft, system architecture, and technical writing." />
     <meta property="og:image" content="https://abhipraya29.my.id/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Abhipraya — Designer × Coder &amp; Digital Garden" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -24,7 +27,14 @@
     <meta name="twitter:description" content="One mind. Two disciplines. Product designer and software developer exploring interface craft, system architecture, and technical writing." />
     <meta name="twitter:image" content="https://abhipraya29.my.id/og.png" />
 
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#F7F8FB" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#111722" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+
+    <!-- Zero-flash Theme Initialization -->
+    <script src="./theme-init.js"></script>
 
     <!-- Typography (Familjen Grotesk, IBM Plex Sans & JetBrains Mono) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -32,7 +42,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 
     <!-- Core Stylesheet with Version Cache-Buster -->
-    <link rel="stylesheet" href="./styles.css?v=20261116-v15" />
+    <link rel="stylesheet" href="./styles.css?v=20261214-v16" />
 
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
@@ -142,13 +152,13 @@
                 <!-- Layer B: Coder (Base Photographic Cutout) -->
                 <picture>
                   <source srcset="assets/portrait/portrait-cutout-coder.webp" type="image/webp" />
-                  <img class="adham-portrait-layer portrait-layer-coder" src="assets/portrait/portrait-cutout-coder.png" alt="Abhipraya — Coder photographic identity" width="680" height="820" />
+                  <img class="adham-portrait-layer portrait-layer-coder" src="assets/portrait/portrait-cutout-coder.png" alt="Abhipraya — Coder photographic identity" width="680" height="820" fetchpriority="high" decoding="async" />
                 </picture>
 
                 <!-- Layer A: Designer (Artistic Painted Cutout) -->
                 <picture>
                   <source srcset="assets/portrait/portrait-cutout-designer.webp" type="image/webp" />
-                  <img class="adham-portrait-layer portrait-layer-designer" src="assets/portrait/portrait-cutout-designer.png" alt="Abhipraya — Designer creative painted identity" width="680" height="820" />
+                  <img class="adham-portrait-layer portrait-layer-designer" src="assets/portrait/portrait-cutout-designer.png" alt="Abhipraya — Designer creative painted identity" width="680" height="820" fetchpriority="high" decoding="async" />
                 </picture>
               </div>
             </div>
@@ -234,7 +244,7 @@
             <!-- 01: IPGuard -->
             <article class="project-entry" data-discipline="combined">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/ipguard/ipguard-vault.png" alt="IPGuard authenticated asset vault screen" loading="lazy" />
+                <img class="project-img" src="assets/projects/ipguard/ipguard-vault.webp" alt="IPGuard authenticated asset vault screen" loading="lazy" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -312,7 +322,7 @@
             <!-- 03: Happy Budgeting -->
             <article class="project-entry" data-discipline="design">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/happy-budgeting/budgeting-dashboard.png" alt="Institutional financial management system dashboard design" loading="lazy" />
+                <img class="project-img" src="assets/projects/happy-budgeting/budgeting-dashboard.webp" alt="Institutional financial management system dashboard design" loading="lazy" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -349,7 +359,7 @@
             <!-- 04: Bike Sharing Analytics -->
             <article class="project-entry" data-discipline="development">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/bike-sharing/bike-sharing-plot-1.png" alt="Bike Sharing analytics hourly demand distribution chart" loading="lazy" />
+                <img class="project-img" src="assets/projects/bike-sharing/bike-sharing-plot-1.webp" alt="Bike Sharing analytics hourly demand distribution chart" loading="lazy" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -389,7 +399,7 @@
             <!-- 05: SPADA Academic Bot -->
             <article class="project-entry" data-discipline="development">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/spada-bot/spada-bot-preview.png" alt="SPADA Wimaya Assistant Telegram Bot interface and architecture" loading="lazy" />
+                <img class="project-img" src="assets/projects/spada-bot/spada-bot-preview.webp" alt="SPADA Wimaya Assistant Telegram Bot interface and architecture" loading="lazy" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -452,7 +462,7 @@
             <!-- 07: JogjaLensa -->
             <article class="project-entry" data-discipline="development">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/jogjalensa-malioboro-small.jpg" alt="JogjaLensa camera rental marketplace preview" loading="lazy" />
+                <img class="project-img" src="assets/jogjalensa-malioboro-small.webp" alt="JogjaLensa camera rental marketplace preview" loading="lazy" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -509,7 +519,7 @@
             <!-- 09: Find IT! UCD Best Video -->
             <article class="project-entry" data-discipline="design">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/sertifikat/findit-2026-best-video.jpg" alt="Find IT! 2026 Best Video Winner Certificate, KMTETI FT UGM" loading="lazy" />
+                <img class="project-img" src="assets/sertifikat/findit-2026-best-video.webp" alt="Find IT! 2026 Best Video Winner Certificate, KMTETI FT UGM" loading="lazy" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -554,9 +564,9 @@
             <article class="video-gallery-card">
               <h3 class="project-title video-gallery-card-title">PekanIT — Eye AI</h3>
               <div class="video-gallery-frame">
-                <video class="gallery-video" controls preload="metadata" playsinline poster="assets/videos/posters/pekanit-eye-ai.webp" aria-label="Video portofolio PekanIT Eye AI">
+                <video class="gallery-video" controls preload="none" playsinline poster="assets/videos/posters/pekanit-eye-ai.webp" aria-label="PekanIT Eye AI portfolio video">
                   <source src="assets/videos/pekanit-eye-ai.mp4" type="video/mp4" />
-                  Browser Anda tidak mendukung pemutaran video.
+                  Your browser does not support HTML5 video playback.
                 </video>
               </div>
               <div class="project-meta-eyebrow">
@@ -569,9 +579,9 @@
             <article class="video-gallery-card">
               <h3 class="project-title video-gallery-card-title">GEMASTIK — Flood Reporting</h3>
               <div class="video-gallery-frame">
-                <video class="gallery-video" controls preload="metadata" playsinline poster="assets/videos/posters/gemastik-flood-reporting.webp" aria-label="Video portofolio GEMASTIK Flood Reporting">
+                <video class="gallery-video" controls preload="none" playsinline poster="assets/videos/posters/gemastik-flood-reporting.webp" aria-label="GEMASTIK Flood Reporting portfolio video">
                   <source src="assets/videos/gemastik-flood-reporting.mp4" type="video/mp4" />
-                  Browser Anda tidak mendukung pemutaran video.
+                  Your browser does not support HTML5 video playback.
                 </video>
               </div>
               <div class="project-meta-eyebrow">
@@ -591,27 +601,27 @@
               <div class="video-sequence-grid">
                 <figure class="video-sequence-item">
                   <div class="video-gallery-frame">
-                    <video class="gallery-video" controls preload="metadata" playsinline poster="assets/videos/posters/kcf-sequence-01.webp" aria-label="After Movie KCF 26 sequence 1">
+                    <video class="gallery-video" controls preload="none" playsinline poster="assets/videos/posters/kcf-sequence-01.webp" aria-label="After Movie KCF 26 sequence 1">
                       <source src="assets/videos/event-sequence-01.mp4" type="video/mp4" />
-                      Browser Anda tidak mendukung pemutaran video.
+                      Your browser does not support HTML5 video playback.
                     </video>
                   </div>
                   <figcaption class="video-sequence-title">Sequence 1</figcaption>
                 </figure>
                 <figure class="video-sequence-item">
                   <div class="video-gallery-frame">
-                    <video class="gallery-video" controls preload="metadata" playsinline poster="assets/videos/posters/kcf-sequence-02.webp" aria-label="After Movie KCF 26 sequence 2">
+                    <video class="gallery-video" controls preload="none" playsinline poster="assets/videos/posters/kcf-sequence-02.webp" aria-label="After Movie KCF 26 sequence 2">
                       <source src="assets/videos/event-motion.mp4" type="video/mp4" />
-                      Browser Anda tidak mendukung pemutaran video.
+                      Your browser does not support HTML5 video playback.
                     </video>
                   </div>
                   <figcaption class="video-sequence-title">Sequence 2</figcaption>
                 </figure>
                 <figure class="video-sequence-item">
                   <div class="video-gallery-frame">
-                    <video class="gallery-video" controls preload="metadata" playsinline poster="assets/videos/posters/kcf-sequence-03.webp" aria-label="After Movie KCF 26 sequence 3">
+                    <video class="gallery-video" controls preload="none" playsinline poster="assets/videos/posters/kcf-sequence-03.webp" aria-label="After Movie KCF 26 sequence 3">
                       <source src="assets/videos/event-sequence-03.mp4" type="video/mp4" />
-                      Browser Anda tidak mendukung pemutaran video.
+                      Your browser does not support HTML5 video playback.
                     </video>
                   </div>
                   <figcaption class="video-sequence-title">Sequence 3</figcaption>
@@ -740,7 +750,7 @@
                 <circle cx="11" cy="11" r="8"></circle>
                 <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
               </svg>
-              <input type="text" id="shelvesSearch" class="shelves-search-input" placeholder="Search notes by keyword, tag..." aria-label="Search shelves notes" />
+              <input type="search" id="shelvesSearch" class="shelves-search-input" placeholder="Search notes by keyword, tag..." aria-label="Search shelves notes" />
             </div>
           </div>
 
@@ -771,7 +781,7 @@
               <p class="note-summary">
                 A technical deep dive into leveraging non-exportable hardware keys inside the Android Trusted Execution Environment (TEE) to sign cryptographic server challenges.
               </p>
-              <button class="btn-case-study note-link-action" onclick="openArticleReader('hw-bound-auth')" type="button">Read Note &rarr;</button>
+              <button class="btn-case-study note-link-action" data-article-id="hw-bound-auth" type="button">Read Note &rarr;</button>
             </article>
 
             <article class="note-card-editorial">
@@ -780,7 +790,7 @@
               <p class="note-summary">
                 Engineering a sub-16ms Socket.IO LAN event loop with atomic POSIX file persistence to synchronize transparent 1080p OBS overlays with zero reload flashes.
               </p>
-              <button class="btn-case-study note-link-action" onclick="openArticleReader('realtime-socket-state')" type="button">Read Note &rarr;</button>
+              <button class="btn-case-study note-link-action" data-article-id="realtime-socket-state" type="button">Read Note &rarr;</button>
             </article>
 
             <article class="note-card-editorial">
@@ -789,7 +799,7 @@
               <p class="note-summary">
                 Methodology for structuring Figma design token primitives, semantic bindings, and interactive component states for administrative platforms.
               </p>
-              <button class="btn-case-study note-link-action" onclick="openArticleReader('design-systems-enterprise')" type="button">Read Note &rarr;</button>
+              <button class="btn-case-study note-link-action" data-article-id="design-systems-enterprise" type="button">Read Note &rarr;</button>
             </article>
           </div>
         </div>
@@ -802,7 +812,7 @@
         <div class="container">
           <div class="about-editorial-grid">
             <div class="about-photo-wrap">
-              <img class="about-photo-img" src="assets/foto-abhi.jpeg" alt="Abdillah Abhipraya Abrar holding camera" loading="lazy" />
+              <img class="about-photo-img" src="assets/foto-abhi.webp" alt="Abdillah Abhipraya Abrar holding camera" loading="lazy" />
               <div class="about-photo-caption">
                 Abdillah Abhipraya Abrar — Yogyakarta, Indonesia
               </div>
@@ -1037,7 +1047,10 @@
           <span>/</span>
           <span>Case Study</span>
         </div>
-        <button id="projectDialogClose" class="dialog-close-btn" type="button" aria-label="Close case study dialog">&times;</button>
+        <div class="dialog-actions">
+          <button id="projectDialogShare" class="dialog-share-btn" type="button" aria-label="Copy direct link to case study">Copy link</button>
+          <button id="projectDialogClose" class="dialog-close-btn" type="button" aria-label="Close case study dialog">&times;</button>
+        </div>
       </div>
       <div id="projectDialogBody" class="dialog-body">
         <!-- Injected via script.js -->
@@ -1050,14 +1063,24 @@
         <div id="shelfDialogBreadcrumb" class="dialog-breadcrumb">
           <span>Shelves</span>
         </div>
-        <button id="shelfDialogClose" class="dialog-close-btn" type="button" aria-label="Close article dialog">&times;</button>
+        <div class="dialog-actions">
+          <button id="shelfDialogShare" class="dialog-share-btn" type="button" aria-label="Copy direct link to article">Copy link</button>
+          <button id="shelfDialogClose" class="dialog-close-btn" type="button" aria-label="Close article dialog">&times;</button>
+        </div>
       </div>
       <div id="shelfDialogBody" class="dialog-body">
         <!-- Injected via script.js -->
       </div>
     </dialog>
 
+    <!-- Floating Back to Top -->
+    <button id="backToTopBtn" class="back-to-top-btn" type="button" aria-label="Back to top" hidden>
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+
     <!-- Core Script Engine with Cache-Buster -->
-    <script src="./script.js?v=20261115-v11"></script>
+    <script src="./script.js?v=20261214-v12"></script>
   </body>
 </html>
