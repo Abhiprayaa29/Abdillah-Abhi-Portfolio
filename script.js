@@ -183,6 +183,65 @@ const projectsData = {
       { "src": "assets/sertifikat/findit-2026-best-video.webp", "alt": "Official Best Video Winner Certificate, UX Competition Find IT! 2026, KMTETI FT UGM" },
       { "src": "assets/sertifikat/preview/findit-2026-finalis-full.webp", "alt": "National Finalist Certificate, Future Innovation and Discovery IT! 2026" }
     ]
+  },
+  "wearable-3d": {
+    "title": "Wearable Device — Interactive 3D Product Showcase",
+    "discipline": "design",
+    "categoryLabel": "3D Modeling & Product Visualization",
+    "role": "3D Designer / 3D Modeler",
+    "status": "Interactive 3D & Studio Render Showcase",
+    "overview": "An interactive 3D product visualization showcasing the modeling, enclosure structure, component details, and overall form of a wearable device concept. The showcase combines a real-time web 3D model with studio PBR and clay renders to communicate exterior proportions, parting lines, and mechanical detailing from every angle.",
+    "problem": "Static orthographic drawings and isolated screenshots rarely communicate how a compact wearable enclosure feels in three dimensions — especially around curved shells, strap lug transitions, recessed intake grilles, and sliding access mechanisms. A clear, inspectable 3D presentation was needed to review form continuity and component fit visually.",
+    "designApproach": "Focused on industrial design clarity: clean chamfered transitions, balanced wrist-worn proportions, legible parting lines between upper and lower shells, and restrained matte material look-development so surface curvature and functional cutouts remain easy to read in both light and dark viewing environments.",
+    "modelingProcess": "Built in Blender as a modular multi-part hard-surface assembly covering the outer shell, upper cover, sliding access lid, guide rails, tactile buttons, side intake grille, strap lugs, buckle hardware, and internal packaging proxies. Meshes were cleaned of microscopic bevel slivers, checked for manifold topology, centered at world origin, and exported to glTF/GLB for smooth real-time web rendering.",
+    "productFeatures": "Rounded two-piece wearable enclosure with recessed side intake grille, top sliding access hatch on dual guide rails, precision nozzle outlet, dual side tactile buttons, rear service cover, and integrated 20 mm strap lug and buckle geometry.",
+    "contribution": "My role was specifically 3D modeling and product visualization: constructing and refining the 3D enclosure geometry, organizing modular mechanical parts, setting up studio Cycles PBR and clay look-development renders, and optimizing the model for interactive web 3D exploration. I did not develop the underlying hardware, electronics, firmware, or the broader product concept.",
+    "stack": ["Blender", "3D Product Modeling", "Cycles PBR", "Clay Look-Dev", "glTF / Web 3D"],
+    "image": "assets/projects/wearable-3d/wearable-hero.webp",
+    "model3d": {
+      "src": "assets/projects/wearable-3d/wearable-device.glb",
+      "poster": "assets/projects/wearable-3d/wearable-hero.webp",
+      "alt": "Interactive 3D model of a wearable device product enclosure concept"
+    },
+    "gallery": [
+      { "src": "assets/projects/wearable-3d/wearable-hero.webp", "alt": "Wearable device concept studio hero render showcasing rounded enclosure silhouette and PBR materials" },
+      { "src": "assets/projects/wearable-3d/wearable-product-view.webp", "alt": "Wearable device three-quarter product view highlighting strap lugs, buckle hardware, and surface finish" },
+      { "src": "assets/projects/wearable-3d/wearable-detail.webp", "alt": "Close-up detail render of wearable enclosure parting lines, side intake grille, and tactile buttons" },
+      { "src": "assets/projects/wearable-3d/wearable-nozzle-closeup.webp", "alt": "Close-up render of the precision outlet port and sliding access lid mechanism" },
+      { "src": "assets/projects/wearable-3d/wearable-clay-hero.webp", "alt": "Studio clay render verifying clean form language, bevel transitions, and surface continuity" }
+    ]
+  },
+  "station-3d": {
+    "title": "Coastal Railway Station — Interactive 3D Environment Showcase",
+    "discipline": "design",
+    "categoryLabel": "3D Environment & Architectural Visualization",
+    "role": "3D Environment Artist / 3D Modeler",
+    "status": "Interactive 3D Diorama & Cycles Render Showcase",
+    "sectionLabels": {
+      "overview": "Environment Overview",
+      "features": "Architectural & Scene Elements",
+      "gallery": "Environment Visualization Gallery"
+    },
+    "overview": "An interactive 3D architectural environment and web diorama of a coastal railway station platform at golden hour. The showcase pairs a real-time interactive glTF diorama with Cycles PBR renders to highlight structural clarity, material contrast, and atmospheric sunset storytelling.",
+    "problem": "Early scene iterations suffered from visual clutter, intersecting geometry, protruding roof beams, floating wall panels, and heavy raw polygon counts (550k+ faces) that made the environment unsuitable for both portfolio presentation and real-time web viewing.",
+    "designApproach": "Applied architectural discipline inspired by minimalist Japanese coastal stations: clean pitched steel canopy framing with flush purlins and rafters, crystal-clear windbreak glass panels, uniform grounded utility cabinets, warm timber-slat seating, full-length sea-edge safety railings, and cohesive golden-hour lighting.",
+    "modelingProcess": "Refined and rebuilt key architectural assemblies in Blender with crisp beveled flat-normal shading, grounded masonry plinth detailing, and procedural PBR roughness variation. For web interactivity, the scene was cleanly bisected into a centered 15 × 20 m architectural diorama plinth, decimated to ~42k polygons, converted to glTF-native PBR materials, and exported as a 4.5 MB uncompressed GLB for strict-CSP real-time rendering.",
+    "productFeatures": "Cantilevered steel-and-glass station shelter with warm linear canopy lighting, three aligned utility cabinets with flush doors and louvered vents, timber-slat waiting bench, grounded station signboard, masonry retaining wall with concrete footing, weathered railway ballast and sleepers, and continuous coastal safety railing.",
+    "contribution": "Handled the complete 3D architectural cleanup, structural redesign of the shelter and platform furnishings, Cycles golden-hour look-development and rendering, and real-time diorama optimization for interactive web 3D exploration.",
+    "stack": ["Blender", "3D Environment Design", "Cycles PBR", "Architectural Look-Dev", "glTF / Web 3D"],
+    "image": "assets/projects/station-3d/station-hero.webp",
+    "model3d": {
+      "src": "assets/projects/station-3d/station-scene.glb",
+      "poster": "assets/projects/station-3d/station-hero.webp",
+      "alt": "Interactive 3D architectural diorama of a coastal railway station platform",
+      "cameraOrbit": "42deg 72deg 105%",
+      "fieldOfView": "34deg"
+    },
+    "gallery": [
+      { "src": "assets/projects/station-3d/station-hero.webp", "alt": "Coastal railway station golden-hour hero render highlighting trackside leading lines, shelter silhouette, and sunset atmosphere" },
+      { "src": "assets/projects/station-3d/station-shelter-detail.webp", "alt": "Close-up architectural detail of the steel shelter canopy, warm linear lighting, timber bench, utility cabinets, and station signboard" },
+      { "src": "assets/projects/station-3d/station-overview.webp", "alt": "Elevated three-quarter architectural overview showing platform proportions, sea-edge safety railing, and railway ballast" }
+    ]
   }
 };
 
@@ -605,11 +664,58 @@ function initWorkSection() {
   applyWorkVisibility();
 
   let activeProjectId = null;
+  let modelViewerLoaded = false;
+
+  function ensureModelViewerLoaded() {
+    if (modelViewerLoaded || customElements.get('model-viewer')) {
+      modelViewerLoaded = true;
+      return;
+    }
+    modelViewerLoaded = true;
+    const s = document.createElement('script');
+    s.type = 'module';
+    s.src = 'https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js';
+    document.head.appendChild(s);
+  }
 
   function openProjectCaseStudy(projId, updateHash = true) {
     const data = projectsData[projId];
     if (!data || !projectDialog || !dialogBody) return;
     activeProjectId = projId;
+
+    if (data.model3d) {
+      ensureModelViewerLoaded();
+    }
+
+    const model3dHtml = data.model3d ? `
+      <div class="model-viewer-card">
+        <model-viewer
+          id="caseStudyModelViewer"
+          class="model-viewer-canvas"
+          src="${data.model3d.src}"
+          poster="${data.model3d.poster}"
+          alt="${data.model3d.alt}"
+          ${data.model3d.cameraOrbit ? `camera-orbit="${data.model3d.cameraOrbit}"` : ''}
+          ${data.model3d.fieldOfView ? `field-of-view="${data.model3d.fieldOfView}"` : ''}
+          camera-controls
+          auto-rotate
+          auto-rotate-delay="1200"
+          rotation-per-second="18deg"
+          interaction-prompt="none"
+          touch-action="pan-y"
+          shadow-intensity="0.7"
+          exposure="1.05"
+          environment-image="neutral"
+        ></model-viewer>
+        <div class="model-viewer-toolbar">
+          <span class="model-viewer-hint">Interactive 3D &middot; Drag to orbit &middot; Scroll to zoom</span>
+          <div class="model-viewer-controls">
+            <button type="button" class="model-ctrl-btn is-active" id="modelAutoRotateBtn" aria-pressed="true">Auto-rotate</button>
+            <button type="button" class="model-ctrl-btn" id="modelResetViewBtn">Reset view</button>
+          </div>
+        </div>
+      </div>
+    ` : '';
 
     const galleryHtml = (data.gallery || []).map(item => `
       <figure style="margin: 20px 0;">
@@ -618,19 +724,41 @@ function initWorkSection() {
       </figure>
     `).join('');
 
-    dialogBody.innerHTML = `
-      <article class="article-reader-container">
-        <div class="project-meta-eyebrow" style="margin-bottom: 8px;">
-          <span class="discipline-tag">${data.discipline.toUpperCase()}</span>
-          <span>·</span>
-          <span>${data.status}</span>
-        </div>
-        <h2 class="article-headline" id="projectDialogTitle">${data.title}</h2>
-        <div class="article-metadata-strip">
-          <span><strong>Role:</strong> ${data.role}</span>
-        </div>
+    const is3dShowcase = Boolean(data.overview);
+    const labels = data.sectionLabels || {};
 
-        <div class="article-content">
+    const bodySectionsHtml = is3dShowcase
+      ? `
+          <h3>${labels.overview || 'Product Overview'}</h3>
+          <p>${data.overview}</p>
+
+          <h3>Problem Statement</h3>
+          <p>${data.problem}</p>
+
+          <h3>Design Approach</h3>
+          <p>${data.designApproach}</p>
+
+          <h3>3D Modeling Process</h3>
+          <p>${data.modelingProcess}</p>
+
+          <h3>${labels.features || 'Product Features'}</h3>
+          <p>${data.productFeatures}</p>
+
+          ${model3dHtml ? `<h3>Interactive 3D Exploration</h3>${model3dHtml}` : ''}
+
+          ${galleryHtml ? `<h3>${labels.gallery || 'Product Visualization Gallery'}</h3>${galleryHtml}` : ''}
+
+          <h3>My Contribution</h3>
+          <p>${data.contribution}</p>
+
+          <h3>Tools &amp; Technologies</h3>
+          <div class="project-tech-stack" style="margin-top: 12px;">
+            ${data.stack.map(s => `<span class="tech-tag">${s}</span>`).join('')}
+          </div>
+      `
+      : `
+          ${model3dHtml}
+
           <h3>Problem Statement</h3>
           <p>${data.problem}</p>
 
@@ -659,6 +787,22 @@ function initWorkSection() {
           <div class="project-tech-stack" style="margin-top: 12px;">
             ${data.stack.map(s => `<span class="tech-tag">${s}</span>`).join('')}
           </div>
+      `;
+
+    dialogBody.innerHTML = `
+      <article class="article-reader-container">
+        <div class="project-meta-eyebrow" style="margin-bottom: 8px;">
+          <span class="discipline-tag">${(data.categoryLabel || data.discipline).toUpperCase()}</span>
+          <span>·</span>
+          <span>${data.status}</span>
+        </div>
+        <h2 class="article-headline" id="projectDialogTitle">${data.title}</h2>
+        <div class="article-metadata-strip">
+          <span><strong>Role:</strong> ${data.role}</span>
+        </div>
+
+        <div class="article-content">
+          ${bodySectionsHtml}
 
           ${data.github ? `
             <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-color);">
@@ -670,6 +814,31 @@ function initWorkSection() {
         </div>
       </article>
     `;
+
+    if (data.model3d) {
+      const mv = document.getElementById('caseStudyModelViewer');
+      const rotateBtn = document.getElementById('modelAutoRotateBtn');
+      const resetBtn = document.getElementById('modelResetViewBtn');
+      if (mv && rotateBtn) {
+        rotateBtn.addEventListener('click', () => {
+          const active = mv.hasAttribute('auto-rotate');
+          if (active) {
+            mv.removeAttribute('auto-rotate');
+          } else {
+            mv.setAttribute('auto-rotate', '');
+          }
+          rotateBtn.classList.toggle('is-active', !active);
+          rotateBtn.setAttribute('aria-pressed', String(!active));
+        });
+      }
+      if (mv && resetBtn) {
+        resetBtn.addEventListener('click', () => {
+          mv.cameraOrbit = data.model3d.cameraOrbit || 'auto auto auto';
+          mv.fieldOfView = data.model3d.fieldOfView || 'auto';
+          if (typeof mv.jumpCameraToGoal === 'function') mv.jumpCameraToGoal();
+        });
+      }
+    }
 
     dialogBody.scrollTop = 0;
     projectDialog.scrollTop = 0;

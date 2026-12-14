@@ -2229,6 +2229,66 @@ button:active {
   cursor: zoom-in;
 }
 
+/* Interactive 3D Model Viewer inside Case Study Modal */
+.model-viewer-card {
+  margin: 24px 0 32px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: var(--bg-secondary);
+  overflow: hidden;
+}
+
+.model-viewer-canvas {
+  display: block;
+  width: 100%;
+  height: clamp(300px, 46vh, 440px);
+  background: var(--bg-secondary);
+  --poster-color: transparent;
+}
+
+.model-viewer-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-top: 1px solid var(--border-color);
+  background: var(--bg-surface);
+}
+
+.model-viewer-hint {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.model-viewer-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.model-ctrl-btn {
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.model-ctrl-btn:hover,
+.model-ctrl-btn.is-active {
+  color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  background: var(--accent-tint);
+}
+
 /* Minimalist Editorial Image Lightbox */
 .image-lightbox-dialog {
   margin: auto;
