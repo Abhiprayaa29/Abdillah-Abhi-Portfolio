@@ -663,6 +663,8 @@ function initWorkSection() {
 
   applyWorkVisibility();
 
+  const DEFAULT_PAGE_TITLE = document.title;
+
   let activeProjectId = null;
   let modelViewerLoaded = false;
 
@@ -842,6 +844,7 @@ function initWorkSection() {
 
     dialogBody.scrollTop = 0;
     projectDialog.scrollTop = 0;
+    document.title = `${data.title} | Abhipraya`;
     if (updateHash && window.location.hash !== `#project=${projId}`) {
       history.replaceState(null, '', `#project=${projId}`);
     }
@@ -870,6 +873,7 @@ function initWorkSection() {
     dialogClose.addEventListener('click', () => projectDialog.close());
     projectDialog.addEventListener('close', () => {
       activeProjectId = null;
+      document.title = DEFAULT_PAGE_TITLE;
       if (window.location.hash.startsWith('#project=')) {
         history.replaceState(null, '', window.location.pathname + window.location.search);
       }

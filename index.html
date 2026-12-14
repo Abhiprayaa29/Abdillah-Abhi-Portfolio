@@ -3,35 +3,41 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Abhipraya — Designer × Coder & Digital Garden</title>
-    
+    <title>Abhipraya — Designer &amp; Software Developer | Portfolio</title>
+
     <!-- SEO & Metadata -->
-    <meta name="description" content="Personal portfolio and digital garden of Abdillah Abhipraya Abrar. Product designer and software developer exploring the space between visual design and software engineering." />
+    <meta name="description" content="Portfolio of Abdillah Abhipraya Abrar — Designer × Coder in Yogyakarta. UI/UX design, full-stack software engineering, cybersecurity, AI, and 3D visualization." />
     <meta name="author" content="Abdillah Abhipraya Abrar" />
-    <meta name="keywords" content="Abdillah Abhipraya Abrar, Abhipraya, Designer, Coder, Portfolio, Digital Garden, UI/UX, Software Engineer, Full-Stack, Cryptography, UPN Veteran Yogyakarta" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href="https://abhipraya29.my.id/" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Abhipraya — Designer × Coder" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://abhipraya29.my.id/" />
-    <meta property="og:title" content="Abhipraya — Designer × Coder & Digital Garden" />
-    <meta property="og:description" content="One mind. Two disciplines. Product designer and software developer exploring interface craft, system architecture, and technical writing." />
+    <meta property="og:title" content="Abhipraya — Designer &amp; Software Developer | Portfolio" />
+    <meta property="og:description" content="Portfolio of Abdillah Abhipraya Abrar — Designer × Coder. UI/UX design, full-stack software engineering, cybersecurity, AI, and 3D visualization." />
     <meta property="og:image" content="https://abhipraya29.my.id/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Abhipraya — Designer × Coder &amp; Digital Garden" />
+    <meta property="og:image:alt" content="Abhipraya — Designer &amp; Software Developer Portfolio" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Abhipraya — Designer × Coder & Digital Garden" />
-    <meta name="twitter:description" content="One mind. Two disciplines. Product designer and software developer exploring interface craft, system architecture, and technical writing." />
+    <meta name="twitter:title" content="Abhipraya — Designer &amp; Software Developer | Portfolio" />
+    <meta name="twitter:description" content="Portfolio of Abdillah Abhipraya Abrar — Designer × Coder. UI/UX design, full-stack software engineering, cybersecurity, AI, and 3D visualization." />
     <meta name="twitter:image" content="https://abhipraya29.my.id/og.png" />
+    <meta name="twitter:image:alt" content="Abhipraya — Designer &amp; Software Developer Portfolio" />
 
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#F7F8FB" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="manifest" href="./manifest.webmanifest" />
+
+    <!-- Preload Above-the-Fold Hero LCP Image -->
+    <link rel="preload" as="image" href="assets/portrait/portrait-cutout-coder.webp" type="image/webp" fetchpriority="high" />
 
     <!-- Zero-flash Theme Initialization -->
     <script src="./theme-init.js"></script>
@@ -42,25 +48,96 @@
     <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 
     <!-- Core Stylesheet with Version Cache-Buster -->
-    <link rel="stylesheet" href="./styles.css?v=20261214-v18" />
+    <link rel="stylesheet" href="./styles.css?v=20261214-v19" />
 
-    <!-- JSON-LD Structured Data -->
+    <!-- JSON-LD Structured Data (@graph: WebSite, ProfilePage, Person, CreativeWork, BlogPosting) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Abdillah Abhipraya Abrar",
-        "url": "https://abhipraya29.my.id/",
-        "sameAs": [
-          "https://github.com/Abhiprayaa29",
-          "https://linkedin.com/in/abdillah-abhi"
-        ],
-        "jobTitle": "Product Designer & Software Engineer",
-        "worksFor": {
-          "@type": "EducationalOrganization",
-          "name": "UPN Veteran Yogyakarta"
-        },
-        "description": "Product designer and software engineer bridging human-centered interface design and robust system architecture."
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://abhipraya29.my.id/#website",
+            "url": "https://abhipraya29.my.id/",
+            "name": "Abhipraya — Designer & Software Developer Portfolio",
+            "description": "Personal portfolio and digital garden of Abdillah Abhipraya Abrar, showcasing UI/UX design, full-stack software engineering, cybersecurity, AI, and 3D visualization.",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://abhipraya29.my.id/#person" }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://abhipraya29.my.id/#profilepage",
+            "url": "https://abhipraya29.my.id/",
+            "name": "Abhipraya — Designer & Software Developer | Portfolio",
+            "dateModified": "2026-12-14",
+            "inLanguage": "en",
+            "isPartOf": { "@id": "https://abhipraya29.my.id/#website" },
+            "mainEntity": { "@id": "https://abhipraya29.my.id/#person" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://abhipraya29.my.id/#person",
+            "name": "Abdillah Abhipraya Abrar",
+            "alternateName": "Abhipraya",
+            "url": "https://abhipraya29.my.id/",
+            "image": "https://abhipraya29.my.id/assets/foto-abhi.webp",
+            "jobTitle": "Product Designer & Software Developer",
+            "description": "Informatics Engineering student, UI/UX designer, and software developer in Yogyakarta bridging human-centered interface design, full-stack engineering, cybersecurity, AI automation, and 3D visualization.",
+            "homeLocation": {
+              "@type": "Place",
+              "name": "Yogyakarta, Indonesia"
+            },
+            "affiliation": {
+              "@type": "CollegeOrUniversity",
+              "name": "Universitas Pembangunan Nasional Veteran Yogyakarta"
+            },
+            "knowsAbout": [
+              "UI/UX Design",
+              "Product Design",
+              "Full-Stack Web Development",
+              "Software Architecture",
+              "Cybersecurity",
+              "Applied Cryptography",
+              "Artificial Intelligence & Automation",
+              "3D Modeling & Product Visualization",
+              "Augmented Reality"
+            ],
+            "sameAs": [
+              "https://github.com/Abhiprayaa29",
+              "https://linkedin.com/in/abdillah-abhi"
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://abhipraya29.my.id/#projects",
+            "name": "Selected Software, Design & 3D Projects",
+            "numberOfItems": 11,
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "item": { "@type": "CreativeWork", "name": "IPGuard — Secure Digital Asset Protection Platform", "url": "https://abhipraya29.my.id/#project=ipguard", "creator": { "@id": "https://abhipraya29.my.id/#person" }, "about": "Zero-knowledge file vault with Android TEE/StrongBox hardware authentication, XChaCha20-Poly1305 encryption, and Ed25519 steganography." } },
+              { "@type": "ListItem", "position": 2, "item": { "@type": "CreativeWork", "name": "MLBB Draft Studio — Broadcast Overlays & Operator Panel", "url": "https://abhipraya29.my.id/#project=mlbb", "creator": { "@id": "https://abhipraya29.my.id/#person" }, "about": "Server-authoritative esports draft engine and transparent 1080p OBS broadcast overlays synchronized via Socket.IO." } },
+              { "@type": "ListItem", "position": 3, "item": { "@type": "CreativeWork", "name": "Wearable Device — Interactive 3D Product Showcase", "url": "https://abhipraya29.my.id/#project=wearable-3d", "creator": { "@id": "https://abhipraya29.my.id/#person" }, "about": "Interactive 3D product visualization showcasing wearable enclosure modeling, component details, and studio PBR & clay renders." } },
+              { "@type": "ListItem", "position": 4, "item": { "@type": "CreativeWork", "name": "Coastal Railway Station — Interactive 3D Environment Showcase", "url": "https://abhipraya29.my.id/#project=station-3d", "creator": { "@id": "https://abhipraya29.my.id/#person" }, "about": "Interactive 3D architectural environment diorama depicting a coastal railway platform at golden hour." } },
+              { "@type": "ListItem", "position": 5, "item": { "@type": "CreativeWork", "name": "Financial Management System — Workflow Analysis & Prototype", "url": "https://abhipraya29.my.id/#project=happy-budgeting", "creator": { "@id": "https://abhipraya29.my.id/#person" }, "about": "Institutional budget verification workflow analysis, DFD Level 0–3, SRS, and interactive Figma prototype." } },
+              { "@type": "ListItem", "position": 6, "item": { "@type": "CreativeWork", "name": "Bike Sharing Analytics — Exploratory Data Analysis & Streamlit App", "url": "https://abhipraya29.my.id/#project=bike-sharing", "creator": { "@id": "https://abhipraya29.my.id/#person" }, "about": "End-to-end exploratory data analysis and interactive Streamlit dashboard on 17,379 hourly urban bike rental records." } },
+              { "@type": "ListItem", "position": 7, "item": { "@type": "CreativeWork", "name": "SPADA Academic Assistant — Telegram Automation Bot", "url": "https://abhipraya29.my.id/#project=spada-bot", "creator": { "@id": "https://abhipraya29.my.id/#person" }, "about": "Automated Telegram bot monitoring university LMS assignments and deadlines using Python and SQLite." } },
+              { "@type": "ListItem", "position": 8, "item": { "@type": "CreativeWork", "name": "SimpleARPlacement — Augmented Reality Surface Engine", "url": "https://abhipraya29.my.id/#project=simple-ar", "creator": { "@id": "https://abhipraya29.my.id/#person" }, "about": "Android ARCore surface detection and 3D spatial object placement prototype built with Unity and C#." } },
+              { "@type": "ListItem", "position": 9, "item": { "@type": "CreativeWork", "name": "JogjaLensa — Camera & Lens Rental Marketplace", "url": "https://abhipraya29.my.id/#project=jogjalensa", "creator": { "@id": "https://abhipraya29.my.id/#person" }, "about": "Full-stack photography equipment rental platform with real-time availability validation in Yogyakarta." } },
+              { "@type": "ListItem", "position": 10, "item": { "@type": "CreativeWork", "name": "Cerberus — AI Orchestrator for Penetration Testing Workflow", "url": "https://abhipraya29.my.id/#project=cerberus", "creator": { "@id": "https://abhipraya29.my.id/#person" }, "about": "Autonomous multi-agent penetration testing orchestrator automating reconnaissance and finding verification." } },
+              { "@type": "ListItem", "position": 11, "item": { "@type": "CreativeWork", "name": "UX Competition Best Video Case Study — Find IT! UGM", "url": "https://abhipraya29.my.id/#project=ucd-comp", "creator": { "@id": "https://abhipraya29.my.id/#person" }, "about": "User-Centered Design case study for multi-modal public transit routing, Best Video Award winner & National Finalist at Find IT! 2026 UGM." } }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://abhipraya29.my.id/#notes",
+            "name": "Featured Technical Notes & Retrospectives",
+            "numberOfItems": 3,
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "item": { "@type": "BlogPosting", "headline": "Eliminating Shared Secrets: Zero-Password Hardware Authentication via ECDSA P-256", "url": "https://abhipraya29.my.id/#article=hw-bound-auth", "author": { "@id": "https://abhipraya29.my.id/#person" } } },
+              { "@type": "ListItem", "position": 2, "item": { "@type": "BlogPosting", "headline": "Real-Time Deterministic LAN State Synchronization for Broadcast Overlays", "url": "https://abhipraya29.my.id/#article=realtime-socket-state", "author": { "@id": "https://abhipraya29.my.id/#person" } } },
+              { "@type": "ListItem", "position": 3, "item": { "@type": "BlogPosting", "headline": "Hierarchical Design Tokens & State Variants in High-Density Enterprise Software", "url": "https://abhipraya29.my.id/#article=design-systems-enterprise", "author": { "@id": "https://abhipraya29.my.id/#person" } } }
+            ]
+          }
+        ]
       }
     </script>
   </head>
@@ -125,7 +202,7 @@
             <!-- LEFT COLUMN: DESIGNER -->
             <div class="hero-col hero-col-designer">
               <span class="hero-eyebrow">Discipline 01</span>
-              <h1 class="hero-title-designer">designer</h1>
+              <p class="hero-title-designer">designer</p>
               <p class="hero-col-desc">
                 Product and visual designer focused on creating intuitive, thoughtful, and aesthetically refined digital experiences.
               </p>
@@ -165,7 +242,7 @@
             <!-- RIGHT COLUMN: CODER -->
             <div class="hero-col hero-col-coder">
               <span class="hero-eyebrow">Discipline 02</span>
-              <h2 class="hero-title-coder">&lt;coder&gt;</h2>
+              <p class="hero-title-coder">&lt;coder&gt;</p>
               <p class="hero-col-desc">
                 Software developer building functional digital products through programming, architecture, and technical problem solving.
               </p>
@@ -194,7 +271,7 @@
               <span>Available for engineering & design collaborations</span>
             </div>
 
-            <h2 class="hero-person-name">Abdillah Abhipraya Abrar</h2>
+            <h1 class="hero-person-name">Abdillah Abhipraya Abrar</h1>
             <div class="hero-person-subtitle">Designer &amp; Coder</div>
 
             <p class="hero-editorial-quote">
@@ -252,7 +329,7 @@
             <!-- 01: IPGuard -->
             <article class="project-entry" data-discipline="combined">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/ipguard/ipguard-vault.webp" alt="IPGuard authenticated asset vault screen" loading="lazy" />
+                <img class="project-img" src="assets/projects/ipguard/ipguard-vault.webp" alt="IPGuard authenticated asset vault screen" loading="lazy" width="1366" height="860" decoding="async" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -292,7 +369,7 @@
             <!-- 02: MLBB Draft Studio -->
             <article class="project-entry" data-discipline="combined">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/mlbb/control-panel-operator.webp" alt="MLBB Draft Studio tournament operator control console" loading="lazy" />
+                <img class="project-img" src="assets/projects/mlbb/control-panel-operator.webp" alt="MLBB Draft Studio tournament operator control console" loading="lazy" width="1600" height="1000" decoding="async" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -332,7 +409,7 @@
             <!-- 03: Wearable Device 3D Product Showcase -->
             <article class="project-entry" data-discipline="design">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/wearable-3d/wearable-hero.webp" alt="Wearable device concept interactive 3D product enclosure studio render" loading="lazy" decoding="async" />
+                <img class="project-img" src="assets/projects/wearable-3d/wearable-hero.webp" alt="Wearable device concept interactive 3D product enclosure studio render" loading="lazy" decoding="async" width="1400" height="787" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -361,7 +438,7 @@
             <!-- 04: Coastal Railway Station 3D Architectural Environment -->
             <article class="project-entry" data-discipline="design">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/station-3d/station-hero.webp" alt="Coastal railway station sunset architectural 3D environment render" loading="lazy" decoding="async" />
+                <img class="project-img" src="assets/projects/station-3d/station-hero.webp" alt="Coastal railway station sunset architectural 3D environment render" loading="lazy" decoding="async" width="1920" height="1080" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -390,7 +467,7 @@
             <!-- 03: Happy Budgeting -->
             <article class="project-entry" data-discipline="design">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/happy-budgeting/budgeting-dashboard.webp" alt="Institutional financial management system dashboard design" loading="lazy" />
+                <img class="project-img" src="assets/projects/happy-budgeting/budgeting-dashboard.webp" alt="Institutional financial management system dashboard design" loading="lazy" width="393" height="1100" decoding="async" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -427,7 +504,7 @@
             <!-- 04: Bike Sharing Analytics -->
             <article class="project-entry" data-discipline="development">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/bike-sharing/bike-sharing-plot-1.webp" alt="Bike Sharing analytics hourly demand distribution chart" loading="lazy" />
+                <img class="project-img" src="assets/projects/bike-sharing/bike-sharing-plot-1.webp" alt="Bike Sharing analytics hourly demand distribution chart" loading="lazy" width="1289" height="551" decoding="async" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -467,7 +544,7 @@
             <!-- 05: SPADA Academic Bot -->
             <article class="project-entry" data-discipline="development">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/spada-bot/spada-bot-preview.webp" alt="SPADA Wimaya Assistant Telegram Bot interface and architecture" loading="lazy" />
+                <img class="project-img" src="assets/projects/spada-bot/spada-bot-preview.webp" alt="SPADA Wimaya Assistant Telegram Bot interface and architecture" loading="lazy" width="1200" height="720" decoding="async" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -501,7 +578,7 @@
             <!-- 06: SimpleARPlacement -->
             <article class="project-entry" data-discipline="combined">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/simple-ar/simple-ar-placement-ui.webp" alt="SimpleARPlacement Android ARCore surface plane hit-testing interface" loading="lazy" />
+                <img class="project-img" src="assets/projects/simple-ar/simple-ar-placement-ui.webp" alt="SimpleARPlacement Android ARCore surface plane hit-testing interface" loading="lazy" width="1080" height="2340" decoding="async" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -530,7 +607,7 @@
             <!-- 07: JogjaLensa -->
             <article class="project-entry" data-discipline="development">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/jogjalensa-malioboro-small.webp" alt="JogjaLensa camera rental marketplace preview" loading="lazy" />
+                <img class="project-img" src="assets/jogjalensa-malioboro-small.webp" alt="JogjaLensa camera rental marketplace preview" loading="lazy" width="1400" height="933" decoding="async" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -558,7 +635,7 @@
             <!-- 08: Cerberus -->
             <article class="project-entry" data-discipline="development">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/cerberus/orchestrator-atlas.webp" alt="Cerberus AI multi-agent orchestration architecture" loading="lazy" />
+                <img class="project-img" src="assets/projects/cerberus/orchestrator-atlas.webp" alt="Cerberus AI multi-agent orchestration architecture" loading="lazy" width="1600" height="540" decoding="async" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -588,7 +665,7 @@
             <!-- 09: Find IT! UCD Best Video -->
             <article class="project-entry" data-discipline="design">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/sertifikat/findit-2026-best-video.webp" alt="Find IT! 2026 Best Video Winner Certificate, KMTETI FT UGM" loading="lazy" />
+                <img class="project-img" src="assets/sertifikat/findit-2026-best-video.webp" alt="Find IT! 2026 Best Video Winner Certificate, KMTETI FT UGM" loading="lazy" width="1280" height="904" decoding="async" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
@@ -714,7 +791,7 @@
         <div class="container">
           <div class="about-editorial-grid">
             <div class="about-photo-wrap">
-              <img class="about-photo-img" src="assets/foto-abhi.webp" alt="Abdillah Abhipraya Abrar holding camera" loading="lazy" />
+              <img class="about-photo-img" src="assets/foto-abhi.webp" alt="Abdillah Abhipraya Abrar holding camera" loading="lazy" width="864" height="1296" decoding="async" />
               <div class="about-photo-caption">
                 Abdillah Abhipraya Abrar — Yogyakarta, Indonesia
               </div>
@@ -736,14 +813,14 @@
 
               <div class="about-parallel-cols">
                 <div class="about-parallel-col">
-                  <h4><span>01</span> As a Designer</h4>
+                  <h3><span>01</span> As a Designer</h3>
                   <p>
                     I design complete design systems, user flows, and high-density enterprise platforms. My focus is typography, spatial hierarchy, accessibility, and interactive prototypes in Figma, complemented by 3D asset modeling in Blender.
                   </p>
                 </div>
 
                 <div class="about-parallel-col">
-                  <h4><span>02</span> As a Coder</h4>
+                  <h3><span>02</span> As a Coder</h3>
                   <p>
                     I build resilient full-stack web applications, asynchronous APIs in FastAPI and Node.js, real-time WebSocket state engines, and hardware-backed cryptographic authentication platforms with verified test suites.
                   </p>
@@ -897,84 +974,84 @@
           <div class="certificate-grid" id="certificateGrid">
             <article class="certificate-card" data-cert-cat="awards">
               <a class="certificate-preview" href="assets/sertifikat/findit-2026-best-video.webp" target="_blank" rel="noopener noreferrer" aria-label="View Find IT! 2026 Best Video Award certificate">
-                <img src="assets/sertifikat/preview/findit-2026-best-video-thumb.webp" alt="Find IT! 2026 Best Video Award certificate preview" loading="lazy" decoding="async" />
+                <img src="assets/sertifikat/preview/findit-2026-best-video-thumb.webp" alt="Find IT! 2026 Best Video Award certificate preview" loading="lazy" decoding="async" width="480" height="339" />
               </a>
               <div class="certificate-card-body"><span class="certificate-issuer">Find IT! · KMTETI FT UGM · May 2026</span><h3>Best Video Award</h3><a href="assets/sertifikat/findit-2026-best-video.webp" target="_blank" rel="noopener noreferrer">View award ↗</a></div>
             </article>
 
             <article class="certificate-card" data-cert-cat="awards">
               <a class="certificate-preview" href="assets/sertifikat/findit-2026-finalis.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Find IT! 2026 National Finalist certificate">
-                <img src="assets/sertifikat/preview/findit-2026-finalis-thumb.webp" alt="Find IT! 2026 National Finalist certificate preview" loading="lazy" decoding="async" />
+                <img src="assets/sertifikat/preview/findit-2026-finalis-thumb.webp" alt="Find IT! 2026 National Finalist certificate preview" loading="lazy" decoding="async" width="480" height="320" />
               </a>
               <div class="certificate-card-body"><span class="certificate-issuer">Find IT! · KMTETI FT UGM · May 2026</span><h3>National Finalist — UX Competition</h3><a href="assets/sertifikat/findit-2026-finalis.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
             </article>
 
             <article class="certificate-card" data-cert-cat="ai">
               <a class="certificate-preview" href="assets/sertifikat/ibm-build-an-ai-agent.pdf" target="_blank" rel="noopener noreferrer" aria-label="View IBM SkillsBuild Build an AI Agent certificate">
-                <img src="assets/sertifikat/preview/ibm-build-an-ai-agent-thumb.webp" alt="IBM SkillsBuild Build an AI Agent certificate preview" loading="lazy" decoding="async" />
+                <img src="assets/sertifikat/preview/ibm-build-an-ai-agent-thumb.webp" alt="IBM SkillsBuild Build an AI Agent certificate preview" loading="lazy" decoding="async" width="480" height="339" />
               </a>
               <div class="certificate-card-body"><span class="certificate-issuer">IBM SkillsBuild · Oct 2026</span><h3>Intelligent by Design: Build an AI Agent</h3><a href="assets/sertifikat/ibm-build-an-ai-agent.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
             </article>
 
             <article class="certificate-card" data-cert-cat="ai">
               <a class="certificate-preview" href="assets/sertifikat/ibm-introduction-to-llm.pdf" target="_blank" rel="noopener noreferrer" aria-label="View IBM SkillsBuild Introduction to Large Language Models certificate">
-                <img src="assets/sertifikat/preview/ibm-introduction-to-llm-thumb.webp" alt="IBM SkillsBuild Introduction to Large Language Models certificate preview" loading="lazy" decoding="async" />
+                <img src="assets/sertifikat/preview/ibm-introduction-to-llm-thumb.webp" alt="IBM SkillsBuild Introduction to Large Language Models certificate preview" loading="lazy" decoding="async" width="480" height="339" />
               </a>
               <div class="certificate-card-body"><span class="certificate-issuer">IBM SkillsBuild · Oct 2026</span><h3>Introduction to Large Language Models</h3><a href="assets/sertifikat/ibm-introduction-to-llm.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
             </article>
 
             <article class="certificate-card" data-cert-cat="ai">
               <a class="certificate-preview" href="assets/sertifikat/komdigi-2026-nocode-studio.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Komdigi Kecerdasan Artifisial No-Code Studio certificate">
-                <img src="assets/sertifikat/preview/komdigi-2026-nocode-studio-thumb.webp" alt="Komdigi Kecerdasan Artifisial No-Code Studio certificate preview" loading="lazy" decoding="async" />
+                <img src="assets/sertifikat/preview/komdigi-2026-nocode-studio-thumb.webp" alt="Komdigi Kecerdasan Artifisial No-Code Studio certificate preview" loading="lazy" decoding="async" width="480" height="339" />
               </a>
               <div class="certificate-card-body"><span class="certificate-issuer">BBLSDM Komdigi · Oct 2026</span><h3>Kecerdasan Artifisial No-Code Studio</h3><a href="assets/sertifikat/komdigi-2026-nocode-studio.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
             </article>
 
             <article class="certificate-card" data-cert-cat="ai">
               <a class="certificate-preview" href="assets/sertifikat/ibm-getting-started-data.pdf" target="_blank" rel="noopener noreferrer" aria-label="View IBM SkillsBuild Getting Started with Data certificate">
-                <img src="assets/sertifikat/preview/ibm-getting-started-data-thumb.webp" alt="IBM SkillsBuild Getting Started with Data certificate preview" loading="lazy" decoding="async" />
+                <img src="assets/sertifikat/preview/ibm-getting-started-data-thumb.webp" alt="IBM SkillsBuild Getting Started with Data certificate preview" loading="lazy" decoding="async" width="480" height="339" />
               </a>
               <div class="certificate-card-body"><span class="certificate-issuer">IBM SkillsBuild · Oct 2026</span><h3>Getting Started with Data</h3><a href="assets/sertifikat/ibm-getting-started-data.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
             </article>
 
             <article class="certificate-card" data-cert-cat="engineering">
               <a class="certificate-preview" href="assets/sertifikat/ibm-lab-troubleshoot-code.pdf" target="_blank" rel="noopener noreferrer" aria-label="View IBM SkillsBuild Troubleshoot Your Code certificate">
-                <img src="assets/sertifikat/preview/ibm-lab-troubleshoot-code-thumb.webp" alt="IBM SkillsBuild Troubleshoot Your Code Using IBM Bob certificate preview" loading="lazy" decoding="async" />
+                <img src="assets/sertifikat/preview/ibm-lab-troubleshoot-code-thumb.webp" alt="IBM SkillsBuild Troubleshoot Your Code Using IBM Bob certificate preview" loading="lazy" decoding="async" width="480" height="339" />
               </a>
               <div class="certificate-card-body"><span class="certificate-issuer">IBM SkillsBuild · Oct 2026</span><h3>Lab: Troubleshoot Your Code Using IBM Bob</h3><a href="assets/sertifikat/ibm-lab-troubleshoot-code.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
             </article>
 
             <article class="certificate-card" data-cert-cat="ai">
               <a class="certificate-preview" href="assets/sertifikat/dicoding-fundamental-analisis-data.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Dicoding Belajar Fundamental Analisis Data certificate">
-                <img src="assets/sertifikat/preview/dicoding-fundamental-analisis-data-thumb.webp" alt="Dicoding Belajar Fundamental Analisis Data certificate preview" loading="lazy" decoding="async" />
+                <img src="assets/sertifikat/preview/dicoding-fundamental-analisis-data-thumb.webp" alt="Dicoding Belajar Fundamental Analisis Data certificate preview" loading="lazy" decoding="async" width="480" height="339" />
               </a>
               <div class="certificate-card-body"><span class="certificate-issuer">Dicoding · Oct 2026</span><h3>Belajar Fundamental Analisis Data</h3><a href="assets/sertifikat/dicoding-fundamental-analisis-data.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
             </article>
 
             <article class="certificate-card" data-cert-cat="ai">
               <a class="certificate-preview" href="assets/sertifikat/dicoding-dasar-data-science.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Dicoding Belajar Dasar Data Science certificate">
-                <img src="assets/sertifikat/preview/dicoding-dasar-data-science-thumb.webp" alt="Dicoding Belajar Dasar Data Science certificate preview" loading="lazy" decoding="async" />
+                <img src="assets/sertifikat/preview/dicoding-dasar-data-science-thumb.webp" alt="Dicoding Belajar Dasar Data Science certificate preview" loading="lazy" decoding="async" width="480" height="339" />
               </a>
               <div class="certificate-card-body"><span class="certificate-issuer">Dicoding</span><h3>Belajar Dasar Data Science</h3><a href="assets/sertifikat/dicoding-dasar-data-science.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
             </article>
 
             <article class="certificate-card" data-cert-cat="ai">
               <a class="certificate-preview" href="assets/sertifikat/dicoding-machine-learning-pemula.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Dicoding Belajar Machine Learning untuk Pemula certificate">
-                <img src="assets/sertifikat/preview/dicoding-machine-learning-pemula-thumb.webp" alt="Dicoding Belajar Machine Learning untuk Pemula certificate preview" loading="lazy" decoding="async" />
+                <img src="assets/sertifikat/preview/dicoding-machine-learning-pemula-thumb.webp" alt="Dicoding Belajar Machine Learning untuk Pemula certificate preview" loading="lazy" decoding="async" width="480" height="339" />
               </a>
               <div class="certificate-card-body"><span class="certificate-issuer">Dicoding</span><h3>Belajar Machine Learning untuk Pemula</h3><a href="assets/sertifikat/dicoding-machine-learning-pemula.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
             </article>
 
             <article class="certificate-card" data-cert-cat="engineering">
               <a class="certificate-preview" href="assets/sertifikat/dicoding-dasar-sql.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Dicoding Belajar Dasar SQL certificate">
-                <img src="assets/sertifikat/preview/dicoding-dasar-sql-thumb.webp" alt="Dicoding Belajar Dasar SQL certificate preview" loading="lazy" decoding="async" />
+                <img src="assets/sertifikat/preview/dicoding-dasar-sql-thumb.webp" alt="Dicoding Belajar Dasar SQL certificate preview" loading="lazy" decoding="async" width="480" height="339" />
               </a>
               <div class="certificate-card-body"><span class="certificate-issuer">Dicoding</span><h3>Belajar Dasar SQL</h3><a href="assets/sertifikat/dicoding-dasar-sql.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
             </article>
 
             <article class="certificate-card" data-cert-cat="engineering">
               <a class="certificate-preview" href="assets/sertifikat/dicoding-memulai-python.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Dicoding Memulai Pemrograman dengan Python certificate">
-                <img src="assets/sertifikat/preview/dicoding-memulai-python-thumb.webp" alt="Dicoding Memulai Pemrograman dengan Python certificate preview" loading="lazy" decoding="async" />
+                <img src="assets/sertifikat/preview/dicoding-memulai-python-thumb.webp" alt="Dicoding Memulai Pemrograman dengan Python certificate preview" loading="lazy" decoding="async" width="480" height="339" />
               </a>
               <div class="certificate-card-body"><span class="certificate-issuer">Dicoding</span><h3>Memulai Pemrograman dengan Python</h3><a href="assets/sertifikat/dicoding-memulai-python.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div>
             </article>
@@ -1182,6 +1259,6 @@
     </button>
 
     <!-- Core Script Engine with Cache-Buster -->
-    <script src="./script.js?v=20261214-v16"></script>
+    <script src="./script.js?v=20261214-v18" defer></script>
   </body>
 </html>

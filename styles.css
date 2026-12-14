@@ -402,6 +402,8 @@ button:active {
 }
 
 .hero-title-designer {
+  font-family: var(--font-editorial);
+  color: var(--text-primary);
   font-size: clamp(2.5rem, 4.5vw, 4rem);
   font-weight: 800;
   letter-spacing: -0.04em;
@@ -416,6 +418,8 @@ button:active {
 }
 
 .hero-title-coder {
+  font-family: var(--font-editorial);
+  color: var(--text-primary);
   font-size: clamp(2.5rem, 4.5vw, 4rem);
   font-weight: 800;
   letter-spacing: -0.04em;
@@ -1387,6 +1391,7 @@ button:active {
   border-top: 1px solid var(--border-color);
 }
 
+.about-parallel-col h3,
 .about-parallel-col h4 {
   font-size: 1rem;
   font-weight: 700;
@@ -1397,6 +1402,7 @@ button:active {
   gap: 8px;
 }
 
+.about-parallel-col h3 span,
 .about-parallel-col h4 span {
   font-family: var(--font-sans);
   color: var(--accent-primary);
