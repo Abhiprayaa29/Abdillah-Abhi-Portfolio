@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#ffffff"/><rect x="7" y="7" width="50" height="50" rx="8" fill="none" stroke="#e7e5dd" stroke-width="2"/><text x="32" y="39" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#b45309">AA</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#111113"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#2C2C32" stroke-width="1.5"/>
+  <!-- Architectural geometric A monogram -->
+  <path d="M32 14L17 50H24.2L27.4 41.6H36.6L39.8 50H47L32 14ZM29.6 35.6L32 28.8L34.4 35.6H29.6Z" fill="#ECECEF"/>
+  <!-- Restrained slate-blue designer x coder accent bar -->
+  <rect x="27" y="45.5" width="10" height="3" rx="1.5" fill="#4B85F7"/>
+</svg>
