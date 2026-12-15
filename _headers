@@ -25,7 +25,7 @@
   Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
 
 /cv/*
-  Cache-Control: public, max-age=86400, must-revalidate
+  Cache-Control: public, max-age=0, must-revalidate
 
 /favicon.svg
   Cache-Control: public, max-age=2592000
