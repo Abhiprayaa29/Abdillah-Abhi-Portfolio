@@ -594,53 +594,22 @@ function initInteractiveSplitHero() {
 
 function initWorkSection() {
   const filterBtns = document.querySelectorAll('.work-filter-bar .filter-btn');
-  const projectEntries = document.querySelectorAll('.project-entry');
+  const categoryGroups = document.querySelectorAll('.work-category-group');
   const projectDialog = document.getElementById('projectDialog');
   const dialogClose = document.getElementById('projectDialogClose');
   const dialogBody = document.getElementById('projectDialogBody');
 
-  const toggleMoreWorkBtn = document.getElementById('toggleMoreWork');
-  const toggleMoreWorkRow = toggleMoreWorkBtn ? toggleMoreWorkBtn.closest('.section-expand-row') : null;
-  const INITIAL_WORK_VISIBLE = 6;
   let activeWorkFilter = 'all';
-  let workExpanded = false;
 
   function applyWorkVisibility() {
-    let shown = 0;
-    let totalMatching = 0;
-    projectEntries.forEach(entry => {
-      const disc = entry.dataset.discipline;
-      const matches =
-        activeWorkFilter === 'all' ||
-        disc === activeWorkFilter ||
-        (activeWorkFilter === 'hybrid' && disc === 'combined');
-
-      if (!matches) {
-        entry.style.display = 'none';
-        return;
-      }
-
-      totalMatching += 1;
-      const shouldShow = activeWorkFilter !== 'all' || workExpanded || shown < INITIAL_WORK_VISIBLE;
-      if (shouldShow) {
-        entry.style.display = 'grid';
-        shown += 1;
-      } else {
-        entry.style.display = 'none';
-      }
+    categoryGroups.forEach(group => {
+      const cat = group.dataset.category;
+      const matches = activeWorkFilter === 'all' || cat === activeWorkFilter;
+      group.style.display = matches ? 'flex' : 'none';
     });
-
-    if (toggleMoreWorkBtn && toggleMoreWorkRow) {
-      const needsToggle = activeWorkFilter === 'all' && totalMatching > INITIAL_WORK_VISIBLE;
-      toggleMoreWorkRow.hidden = !needsToggle;
-      toggleMoreWorkBtn.setAttribute('aria-expanded', String(workExpanded));
-      toggleMoreWorkBtn.textContent = workExpanded
-        ? 'Show fewer projects'
-        : `Show all ${totalMatching} projects`;
-    }
   }
 
-  // Filter Projects by Discipline
+  // Filter Projects by Category Group
   filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
       filterBtns.forEach(b => {
@@ -649,17 +618,10 @@ function initWorkSection() {
       });
       btn.classList.add('active');
       btn.setAttribute('aria-pressed', 'true');
-      activeWorkFilter = btn.dataset.filter;
+      activeWorkFilter = btn.dataset.filter || 'all';
       applyWorkVisibility();
     });
   });
-
-  if (toggleMoreWorkBtn) {
-    toggleMoreWorkBtn.addEventListener('click', () => {
-      workExpanded = !workExpanded;
-      applyWorkVisibility();
-    });
-  }
 
   applyWorkVisibility();
 

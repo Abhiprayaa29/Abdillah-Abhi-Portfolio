@@ -921,6 +921,65 @@ button:active {
   background: var(--accent-tint);
 }
 
+/* Grouped Project Categories */
+.work-groups-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+}
+
+.work-category-group {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.work-group-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.work-group-title-row {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.work-group-num {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+}
+
+.work-group-title {
+  font-size: clamp(1.125rem, 1.6vw, 1.35rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.work-group-count {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  padding: 2px 8px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  background: var(--bg-secondary);
+}
+
+.work-group-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
 /* Editorial Project Layout (Asymmetric, Large Screenshots) */
 .work-editorial-stream {
   display: flex;

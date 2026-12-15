@@ -48,7 +48,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 
     <!-- Core Stylesheet with Version Cache-Buster -->
-    <link rel="stylesheet" href="./styles.css?v=20261214-v19" />
+    <link rel="stylesheet" href="./styles.css?v=20261215-v20" />
 
     <!-- JSON-LD Structured Data (@graph: WebSite, ProfilePage, Person, CreativeWork, BlogPosting) -->
     <script type="application/ld+json">
@@ -315,18 +315,26 @@
             </p>
           </div>
 
-          <!-- Work Filter Bar -->
+                    <!-- Work Filter Bar -->
           <div class="work-filter-bar" role="group" aria-label="Project discipline filters">
             <button class="filter-btn active" data-filter="all" type="button" aria-pressed="true">All Projects (11)</button>
-            <button class="filter-btn" data-filter="hybrid" type="button" aria-pressed="false">Hybrid (3)</button>
-            <button class="filter-btn" data-filter="development" type="button" aria-pressed="false">Development (4)</button>
-            <button class="filter-btn" data-filter="design" type="button" aria-pressed="false">Design (4)</button>
+            <button class="filter-btn" data-filter="systems" type="button" aria-pressed="false">Systems &amp; Full-Stack (3)</button>
+            <button class="filter-btn" data-filter="ai-data" type="button" aria-pressed="false">AI, Data &amp; Automation (3)</button>
+            <button class="filter-btn" data-filter="3d" type="button" aria-pressed="false">3D &amp; Spatial (3)</button>
+            <button class="filter-btn" data-filter="uiux" type="button" aria-pressed="false">UI/UX Design (2)</button>
           </div>
 
-          <!-- Asymmetric Editorial Projects Stream -->
-          <div class="work-editorial-stream">
-            
-            <!-- 01: IPGuard -->
+          <div class="work-groups-stack">
+          <div class="work-category-group" data-category="systems">
+            <div class="work-group-header">
+              <div class="work-group-title-row">
+                <span class="work-group-num">01</span>
+                <h3 class="work-group-title">Systems &amp; Full-Stack Engineering</h3>
+                <span class="work-group-count">3</span>
+              </div>
+              <p class="work-group-desc">End-to-end web platforms, real-time broadcast tooling, and hardware-backed security systems.</p>
+            </div>
+            <div class="work-editorial-stream">
             <article class="project-entry" data-discipline="combined">
               <div class="project-media-wrapper">
                 <img class="project-img" src="assets/projects/ipguard/ipguard-vault.webp" alt="IPGuard authenticated asset vault screen" loading="lazy" width="1366" height="860" decoding="async" />
@@ -366,7 +374,6 @@
               </div>
             </article>
 
-            <!-- 02: MLBB Draft Studio -->
             <article class="project-entry" data-discipline="combined">
               <div class="project-media-wrapper">
                 <img class="project-img" src="assets/projects/mlbb/control-panel-operator.webp" alt="MLBB Draft Studio tournament operator control console" loading="lazy" width="1600" height="1000" decoding="async" />
@@ -406,102 +413,74 @@
               </div>
             </article>
 
-            <!-- 03: Wearable Device 3D Product Showcase -->
-            <article class="project-entry" data-discipline="design">
+            <article class="project-entry" data-discipline="development">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/wearable-3d/wearable-hero.webp" alt="Wearable device concept interactive 3D product enclosure studio render" loading="lazy" decoding="async" width="1400" height="787" />
+                <img class="project-img" src="assets/jogjalensa-malioboro-small.webp" alt="JogjaLensa camera rental marketplace preview" loading="lazy" width="1400" height="933" decoding="async" />
+              </div>
+              <div class="project-content-col">
+                <div class="project-meta-eyebrow">
+                  <span class="discipline-tag">Development / Web</span>
+                  <span>·</span>
+                  <span>Full-Stack Developer</span>
+                </div>
+                <h3 class="project-title">JogjaLensa — Camera &amp; Lens Rental Marketplace</h3>
+                <p class="project-lead">
+                  Full-stack marketplace with user authentication, inventory schedule reservations, and rental history tracking to prevent double-booking for photography rental shops.
+                </p>
+                <div class="project-tech-stack">
+                  <span class="tech-tag">PHP</span>
+                  <span class="tech-tag">MySQL</span>
+                  <span class="tech-tag">Bootstrap</span>
+                  <span class="tech-tag">JavaScript</span>
+                </div>
+                <div class="project-actions">
+                  <button class="btn-case-study" data-project="jogjalensa" type="button">Read Case Study &rarr;</button>
+                  <a href="https://github.com/Abhiprayaa29/ProjectPemogramanWeb-Abdillah-Abhi" target="_blank" rel="noopener noreferrer" class="project-repo-link">Repository &nearr;</a>
+                </div>
+              </div>
+            </article>
+            </div>
+          </div>
+
+          <div class="work-category-group" data-category="ai-data">
+            <div class="work-group-header">
+              <div class="work-group-title-row">
+                <span class="work-group-num">02</span>
+                <h3 class="work-group-title">AI, Data &amp; Automation</h3>
+                <span class="work-group-count">3</span>
+              </div>
+              <p class="work-group-desc">Autonomous agent orchestration, exploratory data pipelines, and event-driven automation services.</p>
+            </div>
+            <div class="work-editorial-stream">
+            <article class="project-entry" data-discipline="development">
+              <div class="project-media-wrapper">
+                <img class="project-img" src="assets/projects/cerberus/orchestrator-atlas.webp" alt="Cerberus AI multi-agent orchestration architecture" loading="lazy" width="1600" height="540" decoding="async" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
                   <span class="featured-pill">Featured</span>
-                  <span class="discipline-tag">3D Modeling &amp; Product Visualization</span>
+                  <span class="discipline-tag">Development / AI &amp; Security</span>
                   <span>·</span>
-                  <span>3D Designer / 3D Modeler</span>
+                  <span>Agent Architect</span>
                 </div>
-                <h3 class="project-title">Wearable Device — Interactive 3D Product Showcase</h3>
+                <h3 class="project-title">Cerberus — AI Orchestrator for Penetration Testing Workflow</h3>
                 <p class="project-lead">
-                  An interactive 3D product visualization showcasing the modeling, enclosure structure, component details, and overall form of a wearable device concept.
+                  Autonomous penetration testing orchestration agent inside oh-my-open-pentest (OpenCode framework) automating recon, sub-agent delegation, and security finding verification.
                 </p>
                 <div class="project-tech-stack">
-                  <span class="tech-tag">Blender</span>
-                  <span class="tech-tag">3D Product Modeling</span>
-                  <span class="tech-tag">Cycles PBR</span>
-                  <span class="tech-tag">Clay Look-Dev</span>
-                  <span class="tech-tag">glTF / Web 3D</span>
+                  <span class="tech-tag">TypeScript</span>
+                  <span class="tech-tag">Bun</span>
+                  <span class="tech-tag">OpenCode</span>
+                  <span class="tech-tag">AI Agents</span>
+                  <span class="tech-tag">Cybersecurity</span>
                 </div>
                 <div class="project-actions">
-                  <button class="btn-case-study" data-project="wearable-3d" type="button">Read Case Study &rarr;</button>
+                  <button class="btn-case-study" data-project="cerberus" type="button">Read Case Study &rarr;</button>
+                  <a href="https://github.com/Abhiprayaa29/Cerberus" target="_blank" rel="noopener noreferrer" class="project-repo-link">Repository &nearr;</a>
                 </div>
               </div>
             </article>
 
-            <!-- 04: Coastal Railway Station 3D Architectural Environment -->
-            <article class="project-entry" data-discipline="design">
-              <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/station-3d/station-hero.webp" alt="Coastal railway station sunset architectural 3D environment render" loading="lazy" decoding="async" width="1920" height="1080" />
-              </div>
-              <div class="project-content-col">
-                <div class="project-meta-eyebrow">
-                  <span class="featured-pill">Featured</span>
-                  <span class="discipline-tag">3D Environment &amp; Architectural Visualization</span>
-                  <span>·</span>
-                  <span>3D Environment Artist</span>
-                </div>
-                <h3 class="project-title">Coastal Railway Station — Interactive 3D Environment Showcase</h3>
-                <p class="project-lead">
-                  An interactive 3D architectural environment diorama depicting a coastal railway platform at golden hour, featuring a steel-and-glass passenger shelter, railway ballast, masonry retaining wall, and atmospheric lighting.
-                </p>
-                <div class="project-tech-stack">
-                  <span class="tech-tag">Blender</span>
-                  <span class="tech-tag">3D Environment Design</span>
-                  <span class="tech-tag">Cycles PBR</span>
-                  <span class="tech-tag">Architectural Look-Dev</span>
-                  <span class="tech-tag">glTF / Web 3D</span>
-                </div>
-                <div class="project-actions">
-                  <button class="btn-case-study" data-project="station-3d" type="button">Read Case Study &rarr;</button>
-                </div>
-              </div>
-            </article>
-
-            <!-- 03: Happy Budgeting -->
-            <article class="project-entry" data-discipline="design">
-              <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/happy-budgeting/budgeting-dashboard.webp" alt="Institutional financial management system dashboard design" loading="lazy" width="393" height="1100" decoding="async" />
-              </div>
-              <div class="project-content-col">
-                <div class="project-meta-eyebrow">
-                  <span class="discipline-tag">Design / Architecture</span>
-                  <span>·</span>
-                  <span>System Analyst &amp; UX Lead</span>
-                </div>
-                <h3 class="project-title">Financial Management System — Workflow Analysis &amp; Prototype</h3>
-                <p class="project-lead">
-                  Institutional research mapping governmental financial governance into hierarchical Data Flow Diagrams (DFD Levels 0–3), relational schemas, and an enterprise Figma design system.
-                </p>
-                <div class="project-highlights-list">
-                  <div class="project-highlight-item">
-                    <strong>Deliverable:</strong>
-                    <span>Exhaustive SRS document, multi-tier approval matrix, and 40+ high-fidelity screens</span>
-                  </div>
-                  <div class="project-highlight-item">
-                    <strong>Impact:</strong>
-                    <span>Approved institutional blueprint for university budgeting digitalization</span>
-                  </div>
-                </div>
-                <div class="project-tech-stack">
-                  <span class="tech-tag">Figma</span>
-                  <span class="tech-tag">DFD Levels 0-3</span>
-                  <span class="tech-tag">SRS</span>
-                  <span class="tech-tag">Design Tokens</span>
-                </div>
-                <div class="project-actions">
-                  <button class="btn-case-study" data-project="happy-budgeting" type="button">Read Case Study &rarr;</button>
-                </div>
-              </div>
-            </article>
-
-            <!-- 04: Bike Sharing Analytics -->
             <article class="project-entry" data-discipline="development">
               <div class="project-media-wrapper">
                 <img class="project-img" src="assets/projects/bike-sharing/bike-sharing-plot-1.webp" alt="Bike Sharing analytics hourly demand distribution chart" loading="lazy" width="1289" height="551" decoding="async" />
@@ -541,7 +520,6 @@
               </div>
             </article>
 
-            <!-- 05: SPADA Academic Bot -->
             <article class="project-entry" data-discipline="development">
               <div class="project-media-wrapper">
                 <img class="project-img" src="assets/projects/spada-bot/spada-bot-preview.webp" alt="SPADA Wimaya Assistant Telegram Bot interface and architecture" loading="lazy" width="1200" height="720" decoding="async" />
@@ -574,8 +552,75 @@
                 </div>
               </div>
             </article>
+            </div>
+          </div>
 
-            <!-- 06: SimpleARPlacement -->
+          <div class="work-category-group" data-category="3d">
+            <div class="work-group-header">
+              <div class="work-group-title-row">
+                <span class="work-group-num">03</span>
+                <h3 class="work-group-title">3D &amp; Spatial Visualization</h3>
+                <span class="work-group-count">3</span>
+              </div>
+              <p class="work-group-desc">Interactive 3D product modeling, architectural dioramas, and markerless mobile augmented reality.</p>
+            </div>
+            <div class="work-editorial-stream">
+            <article class="project-entry" data-discipline="design">
+              <div class="project-media-wrapper">
+                <img class="project-img" src="assets/projects/wearable-3d/wearable-hero.webp" alt="Wearable device concept interactive 3D product enclosure studio render" loading="lazy" decoding="async" width="1400" height="787" />
+              </div>
+              <div class="project-content-col">
+                <div class="project-meta-eyebrow">
+                  <span class="featured-pill">Featured</span>
+                  <span class="discipline-tag">3D Modeling &amp; Product Visualization</span>
+                  <span>·</span>
+                  <span>3D Designer / 3D Modeler</span>
+                </div>
+                <h3 class="project-title">Wearable Device — Interactive 3D Product Showcase</h3>
+                <p class="project-lead">
+                  An interactive 3D product visualization showcasing the modeling, enclosure structure, component details, and overall form of a wearable device concept.
+                </p>
+                <div class="project-tech-stack">
+                  <span class="tech-tag">Blender</span>
+                  <span class="tech-tag">3D Product Modeling</span>
+                  <span class="tech-tag">Cycles PBR</span>
+                  <span class="tech-tag">Clay Look-Dev</span>
+                  <span class="tech-tag">glTF / Web 3D</span>
+                </div>
+                <div class="project-actions">
+                  <button class="btn-case-study" data-project="wearable-3d" type="button">Read Case Study &rarr;</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-entry" data-discipline="design">
+              <div class="project-media-wrapper">
+                <img class="project-img" src="assets/projects/station-3d/station-hero.webp" alt="Coastal railway station sunset architectural 3D environment render" loading="lazy" decoding="async" width="1920" height="1080" />
+              </div>
+              <div class="project-content-col">
+                <div class="project-meta-eyebrow">
+                  <span class="featured-pill">Featured</span>
+                  <span class="discipline-tag">3D Environment &amp; Architectural Visualization</span>
+                  <span>·</span>
+                  <span>3D Environment Artist</span>
+                </div>
+                <h3 class="project-title">Coastal Railway Station — Interactive 3D Environment Showcase</h3>
+                <p class="project-lead">
+                  An interactive 3D architectural environment diorama depicting a coastal railway platform at golden hour, featuring a steel-and-glass passenger shelter, railway ballast, masonry retaining wall, and atmospheric lighting.
+                </p>
+                <div class="project-tech-stack">
+                  <span class="tech-tag">Blender</span>
+                  <span class="tech-tag">3D Environment Design</span>
+                  <span class="tech-tag">Cycles PBR</span>
+                  <span class="tech-tag">Architectural Look-Dev</span>
+                  <span class="tech-tag">glTF / Web 3D</span>
+                </div>
+                <div class="project-actions">
+                  <button class="btn-case-study" data-project="station-3d" type="button">Read Case Study &rarr;</button>
+                </div>
+              </div>
+            </article>
+
             <article class="project-entry" data-discipline="combined">
               <div class="project-media-wrapper">
                 <img class="project-img" src="assets/projects/simple-ar/simple-ar-placement-ui.webp" alt="SimpleARPlacement Android ARCore surface plane hit-testing interface" loading="lazy" width="1080" height="2340" decoding="async" />
@@ -603,66 +648,55 @@
                 </div>
               </div>
             </article>
+            </div>
+          </div>
 
-            <!-- 07: JogjaLensa -->
-            <article class="project-entry" data-discipline="development">
+          <div class="work-category-group" data-category="uiux">
+            <div class="work-group-header">
+              <div class="work-group-title-row">
+                <span class="work-group-num">04</span>
+                <h3 class="work-group-title">UI/UX &amp; Product Design</h3>
+                <span class="work-group-count">2</span>
+              </div>
+              <p class="work-group-desc">User-centered research, institutional workflow architecture, and enterprise design systems.</p>
+            </div>
+            <div class="work-editorial-stream">
+            <article class="project-entry" data-discipline="design">
               <div class="project-media-wrapper">
-                <img class="project-img" src="assets/jogjalensa-malioboro-small.webp" alt="JogjaLensa camera rental marketplace preview" loading="lazy" width="1400" height="933" decoding="async" />
+                <img class="project-img" src="assets/projects/happy-budgeting/budgeting-dashboard.webp" alt="Institutional financial management system dashboard design" loading="lazy" width="393" height="1100" decoding="async" />
               </div>
               <div class="project-content-col">
                 <div class="project-meta-eyebrow">
-                  <span class="discipline-tag">Development / Web</span>
+                  <span class="discipline-tag">Design / Architecture</span>
                   <span>·</span>
-                  <span>Full-Stack Developer</span>
+                  <span>System Analyst &amp; UX Lead</span>
                 </div>
-                <h3 class="project-title">JogjaLensa — Camera &amp; Lens Rental Marketplace</h3>
+                <h3 class="project-title">Financial Management System — Workflow Analysis &amp; Prototype</h3>
                 <p class="project-lead">
-                  Full-stack marketplace with user authentication, inventory schedule reservations, and rental history tracking to prevent double-booking for photography rental shops.
+                  Institutional research mapping governmental financial governance into hierarchical Data Flow Diagrams (DFD Levels 0–3), relational schemas, and an enterprise Figma design system.
                 </p>
+                <div class="project-highlights-list">
+                  <div class="project-highlight-item">
+                    <strong>Deliverable:</strong>
+                    <span>Exhaustive SRS document, multi-tier approval matrix, and 40+ high-fidelity screens</span>
+                  </div>
+                  <div class="project-highlight-item">
+                    <strong>Impact:</strong>
+                    <span>Approved institutional blueprint for university budgeting digitalization</span>
+                  </div>
+                </div>
                 <div class="project-tech-stack">
-                  <span class="tech-tag">PHP</span>
-                  <span class="tech-tag">MySQL</span>
-                  <span class="tech-tag">Bootstrap</span>
-                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">Figma</span>
+                  <span class="tech-tag">DFD Levels 0-3</span>
+                  <span class="tech-tag">SRS</span>
+                  <span class="tech-tag">Design Tokens</span>
                 </div>
                 <div class="project-actions">
-                  <button class="btn-case-study" data-project="jogjalensa" type="button">Read Case Study &rarr;</button>
-                  <a href="https://github.com/Abhiprayaa29/ProjectPemogramanWeb-Abdillah-Abhi" target="_blank" rel="noopener noreferrer" class="project-repo-link">Repository &nearr;</a>
+                  <button class="btn-case-study" data-project="happy-budgeting" type="button">Read Case Study &rarr;</button>
                 </div>
               </div>
             </article>
 
-            <!-- 08: Cerberus -->
-            <article class="project-entry" data-discipline="development">
-              <div class="project-media-wrapper">
-                <img class="project-img" src="assets/projects/cerberus/orchestrator-atlas.webp" alt="Cerberus AI multi-agent orchestration architecture" loading="lazy" width="1600" height="540" decoding="async" />
-              </div>
-              <div class="project-content-col">
-                <div class="project-meta-eyebrow">
-                  <span class="featured-pill">Featured</span>
-                  <span class="discipline-tag">Development / AI &amp; Security</span>
-                  <span>·</span>
-                  <span>Agent Architect</span>
-                </div>
-                <h3 class="project-title">Cerberus — AI Orchestrator for Penetration Testing Workflow</h3>
-                <p class="project-lead">
-                  Autonomous penetration testing orchestration agent inside oh-my-open-pentest (OpenCode framework) automating recon, sub-agent delegation, and security finding verification.
-                </p>
-                <div class="project-tech-stack">
-                  <span class="tech-tag">TypeScript</span>
-                  <span class="tech-tag">Bun</span>
-                  <span class="tech-tag">OpenCode</span>
-                  <span class="tech-tag">AI Agents</span>
-                  <span class="tech-tag">Cybersecurity</span>
-                </div>
-                <div class="project-actions">
-                  <button class="btn-case-study" data-project="cerberus" type="button">Read Case Study &rarr;</button>
-                  <a href="https://github.com/Abhiprayaa29/Cerberus" target="_blank" rel="noopener noreferrer" class="project-repo-link">Repository &nearr;</a>
-                </div>
-              </div>
-            </article>
-
-            <!-- 09: Find IT! UCD Best Video -->
             <article class="project-entry" data-discipline="design">
               <div class="project-media-wrapper">
                 <img class="project-img" src="assets/sertifikat/findit-2026-best-video.webp" alt="Find IT! 2026 Best Video Winner Certificate, KMTETI FT UGM" loading="lazy" width="1280" height="904" decoding="async" />
@@ -690,11 +724,8 @@
                 </div>
               </div>
             </article>
-
+            </div>
           </div>
-
-          <div class="section-expand-row">
-            <button id="toggleMoreWork" class="btn-editorial-secondary" type="button" aria-expanded="false">Show all 11 projects</button>
           </div>
         </div>
       </section>
@@ -1259,6 +1290,6 @@
     </button>
 
     <!-- Core Script Engine with Cache-Buster -->
-    <script src="./script.js?v=20261214-v18" defer></script>
+    <script src="./script.js?v=20261215-v19" defer></script>
   </body>
 </html>
