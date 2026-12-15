@@ -11,6 +11,26 @@
 // =============================================================================
 
 const projectsData = {
+  "lahanaman": {
+    "title": "LahanAman GeoAnalytics DIY — Landslide Risk WebGIS & Decision Support System",
+    "discipline": "combined",
+    "role": "Full-Stack WebGIS Developer",
+    "status": "Deployed WebGIS & SPK Platform",
+    "problem": "Land development and site selection in Yogyakarta (DIY) require evaluating overlapping landslide susceptibility, slope steepness, soil type, geology, rainfall, and land-use constraints—data that is typically fragmented across static GIS layers.",
+    "contribution": "Built the interactive WebGIS frontend with Leaflet & Leaflet-Geoman polygon drawing/upload, integrated multi-criteria SPK scoring modules, and developed the Python Flask + Shapely spatial analysis backend with STRtree indexing and Vercel serverless configuration.",
+    "challenge": "Computing accurate polygon intersections, weighted Factor of Safety (FS) slope stability metrics, and land-use / sensitive-area reports in real time across multi-layer GeoJSON datasets without blocking the browser.",
+    "engineering": "Python Flask API (/api/query, /api/analisis-segmen-kavling), Shapely spatial geometry repair and intersection caching, modular vanilla JS SPK engine with PDF report export, and automated Python & Node test suites.",
+    "design": "Designed a clean split-pane WebGIS workspace with interactive layer toggles, synchronized spatial legend, mobile-responsive drawers, and clear multi-step SPK decision summaries.",
+    "result": "Delivers real-time parcel segmentation, corridor dominance, Factor of Safety estimation, and downloadable PDF SPK reports for Yogyakarta land assessment.",
+    "stack": ["Python", "Flask", "Shapely", "Leaflet", "JavaScript", "GeoJSON", "Vercel"],
+    "github": "https://github.com/Abhiprayaa29/LahanAman-web",
+    "image": "assets/projects/lahanaman/lahanaman-overview.webp",
+    "gallery": [
+      { "src": "assets/projects/lahanaman/lahanaman-overview.webp", "alt": "LahanAman GeoAnalytics DIY WebGIS map and SPK summary panel" },
+      { "src": "assets/projects/lahanaman/lahanaman-criteria.webp", "alt": "LahanAman multi-criteria landslide susceptibility and slope scoring view" },
+      { "src": "assets/projects/lahanaman/lahanaman-decision.webp", "alt": "LahanAman parcel decision recommendation and Factor of Safety breakdown" }
+    ]
+  },
   "ipguard": {
     "title": "IPGuard — Secure Digital Asset Protection Platform",
     "discipline": "combined",
