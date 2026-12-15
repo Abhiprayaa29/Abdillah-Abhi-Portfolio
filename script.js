@@ -71,6 +71,26 @@ const projectsData = {
       { "src": "assets/projects/mlbb/control-panel-grid.webp", "alt": "MLBB Draft Studio hero selection matrix and preset coordinator" }
     ]
   },
+  "food-price-forecasting": {
+    "title": "Food Commodity Price Analysis & Forecasting",
+    "discipline": "development",
+    "role": "Data Scientist & ML Pipeline Engineer",
+    "status": "End-to-End CRISP-DM & Anti-Leakage Audited Pipeline",
+    "problem": "National strategic food commodity prices fluctuate unevenly across provinces and retail channels (producer, traditional, modern). Forecasting price spikes reliably requires strict temporal integrity without look-ahead leakage across 925 parallel time series.",
+    "contribution": "Engineered a 6-phase CRISP-DM pipeline on 1,354,641 raw PIHPS Bank Indonesia daily records (2022–2026) covering 10 commodities, 3 market channels, and 34 provinces — implementing R1–R3 data cleaning, time-aware boundary purging, provincial K-Means clustering, Random Forest early-warning spike classification, Ridge/OLS H+7 regression, and national ARIMA(2,1,2) forecasting.",
+    "challenge": "Preventing target leakage across shifted lag/rolling features when splitting 925 panel series chronologically. Resolved by enforcing boundary purging (removing 6,475 boundary rows per split transition), fitting scalers/encoders strictly on the 914,436-row clean training split, and verifying with 5 automated anti-leakage assertions (T1–T5).",
+    "engineering": "1,307,426 clean model-ready rows × 30 engineered features; K-Means (k=3, Silhouette 0.3523) provincial zoning; Random Forest H+7 ≥ +5% spike EWS (Recall 78.41%, ROC-AUC 0.7714 on N=199,855 test rows); OLS/Ridge H+7 regression (R² 0.9814); and 301-day fixed-origin ARIMA(2,1,2) national forecast (MAPE 5.40%, RMSE Rp 2,844.69).",
+    "result": "Delivered a reproducible, end-to-end audited data science notebook and benchmark report linking provincial price volatility clusters to actionable early-warning thresholds.",
+    "stack": ["Python", "Pandas", "scikit-learn", "Statsmodels ARIMA", "K-Means", "CRISP-DM"],
+    "github": "https://github.com/Abhiprayaa29/1_IFB_RestuBapak",
+    "image": "assets/projects/food-price-forecasting/food-arima-forecast.webp",
+    "gallery": [
+      { "src": "assets/projects/food-price-forecasting/food-arima-forecast.webp", "alt": "National food commodity index multi-step fixed-origin ARIMA(2,1,2) forecast vs actuals (MAPE 5.40%)" },
+      { "src": "assets/projects/food-price-forecasting/food-regression-eval.webp", "alt": "H+7 continuous price regression predicted vs actual evaluation across test split" },
+      { "src": "assets/projects/food-price-forecasting/food-volatility.webp", "alt": "Coefficient of variation (CV) price volatility ranking across 10 strategic food commodities" },
+      { "src": "assets/projects/food-price-forecasting/food-clustering.webp", "alt": "K-Means provincial clustering Elbow and Silhouette optimization (k=3)" }
+    ]
+  },
   "bike-sharing": {
     "title": "Bike Sharing Analytics — Exploratory Data Analysis & Streamlit App",
     "discipline": "development",
